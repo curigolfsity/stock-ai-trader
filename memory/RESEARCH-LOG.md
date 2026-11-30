@@ -12585,3 +12585,37 @@ _Midday Nov 27 (Black Friday): No actions. HON HOLD (+7.22%, buf 7.89%). Equity 
 - Blackout note: FOMC window closes Dec 2 — this is the only remaining entry before Dec 10
 
 _Sources: Alpaca API live; FinScans Nov 30 2026 (WTI $84.14); Arbiterz Nov 30 2026 (Brent $96.22); Bloomberg/USNews Nov 29 2026 (OPEC+ deferred); Newsquawk Oct 30 2026 (CVX Q3); Tapeboard Nov 13 2026 (sector YTD); Regards of Wall Street Nov 30 2026 (SPX futures +1.6%, VIX 23.81); Kiplinger (ADP Dec 2, NFP Dec 4); FinancialContent (HON div $0.70 Dec 4)_
+
+---
+
+### Midday Scan — 2026-11-30 (Day 152, Monday)
+
+**Account (midday ~11:15 AM ET):** Equity $94,340.96 | Cash $59,501.77 (63.1%) | Deployed $34,839.19 (36.9%) | Weekly trades: 1/3 | Phase P&L: −$5,659.04 (−5.66%)
+
+#### Positions
+| Ticker | Shares | Entry | Now | Unrealized | Stop | Buffer |
+|--------|--------|-------|-----|------------|------|--------|
+| HON | 79 | $211.95 | $225.01 | +$1,031.74 (+6.16%) | GTC 8303e452, trail 10%, HWM $232.58, stop $209.322, exp Dec 23 | 6.97% ✓ |
+| CVX | 80 | $215.50 | $213.50 | −$160 (−0.93%) | GTC b307f84f, trail 10%, HWM $213.49, stop $192.141, exp 2027-02-26 | 10.0% ✓ |
+
+#### STEP 3 — Cut at −7%
+- HON +6.16%: NOT triggered ✓
+- CVX −0.93%: NOT triggered ✓
+
+#### STEP 4 — Stop Tighten
+- HON +6.16%: below +15% tighten threshold ($243.74) — no action ✓
+- CVX −0.93%: no action ✓
+
+#### STEP 5 — Critical Action: CVX Stop Placed
+- 10% trailing stop GTC placed (order b307f84f): HWM $213.49 | Stop $192.141 | Exp 2027-02-26
+- Morning scan flagged this as REQUIRED at midday — executed ✓
+
+#### STEP 6 — Intraday Research
+- **HON −1.52% intraday:** No news catalyst identified. Likely sector rotation / general market consolidation post-gap-up open. Spin-off thesis intact; buffer 6.97% healthy. No thesis break.
+- **CVX −0.93% from entry:** Day-1 normal volatility. No energy-specific catalyst. WTI monitoring — must hold >$82 for thesis. HOLD.
+- **Market context:** FOMC blackout begins Dec 2 — no new entries Dec 2–9. Next entry window: Dec 10 post-decision.
+
+#### Actions Taken
+- CVX GTC trailing stop placed (order b307f84f) — only action
+
+_Midday Nov 30: Stop placed for CVX. No triggers. HON HOLD. CVX HOLD. FOMC blackout Dec 2 — no new entries until Dec 10._

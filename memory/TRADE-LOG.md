@@ -7592,6 +7592,40 @@ _Midday Nov 27 (Black Friday): No actions. HON HOLD (+7.22%, buf 7.89%). Equity 
 | Date | Ticker | Side | Shares | Avg Entry | Status | Trail Stop | Thesis | Target | R:R |
 |------|--------|------|--------|-----------|--------|------------|--------|--------|-----|
 | 2026-09-24 | HON | LONG | 79 | $211.95 | FILLED | 10% GTC (order 8303e452; HWM $232.58; stop $209.322; exp Dec 23) | Industrial automation post-spinoff; Q3 beat ($2.27 EPS +34% YoY, guide raised $8.40–$8.45); analyst avg target $254 | ~$254 (+20%) | 2:1 |
-| 2026-11-30 | CVX | LONG | 80 | PENDING FILL | PENDING | 10% trail GTC — to be placed at midday | OPEC+ steady (no hike Nov 29); WTI $84.14 (above $82 gate); Q3 beat $5.28 EPS; Venezuela expansion; Energy sector #1 YTD (+42.3%); FOMC last window | ~+20% (target ~$270 est) | 2:1 |
+| 2026-11-30 | CVX | LONG | 80 | $215.50 | FILLED | 10% GTC (order b307f84f; HWM $213.49; stop $192.141; exp 2027-02-26) | OPEC+ steady (no hike Nov 29); WTI $84.14 (above $82 gate); Q3 beat $5.28 EPS; Venezuela expansion; Energy sector #1 YTD (+42.3%); FOMC last window | ~$258 (+20%) | 2:1 |
 
-**Stop placement reminder (midday):** Confirm CVX fill price → place trailing_stop 10% GTC immediately.
+---
+
+### Midday Scan — 2026-11-30 (Day 152, Monday)
+
+**Account (midday ~11:15 AM ET):** Equity $94,340.96 | Cash $59,501.77 (63.1%) | Deployed $34,839.19 (36.9%) | Weekly trades: 1/3 | Daytrade count: 0
+
+#### STEP 3 — Cut at −7%
+- CVX unrealized_plpc −0.93%: NOT triggered ✓
+- HON unrealized_plpc +6.16%: NOT triggered ✓
+
+#### STEP 4 — Stop Tighten
+- CVX −0.93%: no tightening ✓
+- HON +6.16%: below +15% threshold ($243.74) — no tightening ✓
+- HON GTC 8303e452 (HWM $232.58, stop $209.322, buf 6.97%) intact ✓
+
+#### STEP 5 — CVX Trailing Stop Placed (critical action)
+- **ORDER PLACED:** CVX 10% trailing stop GTC
+  - Order ID: b307f84f-99fd-4d9d-a6a2-4f20e86cb2da
+  - HWM: $213.49 | Stop: $192.141 | Trail: 10% | Exp: 2027-02-26
+  - Buffer: 10.0% ✓
+
+#### STEP 6 — Thesis Check
+- **CVX:** INTACT — entry $215.50, now $213.50 (−0.93% day-1 normal volatility); no negative catalyst found; WTI still above $82 gate; HOLD
+- **HON:** INTACT — −1.52% intraday; no news catalyst; spin-off thesis unchanged; buffer 6.97% healthy; HOLD
+
+#### Actions Taken
+- CVX trailing stop GTC placed (order b307f84f) — stop $192.141, trail 10%
+
+#### Open Positions (updated)
+| Date | Ticker | Side | Shares | Avg Entry | Status | Trail Stop | Thesis | Target | R:R |
+|------|--------|------|--------|-----------|--------|------------|--------|--------|-----|
+| 2026-09-24 | HON | LONG | 79 | $211.95 | FILLED | 10% GTC (order 8303e452; HWM $232.58; stop $209.322; exp Dec 23; buf 6.97%) | Industrial automation post-spinoff; Q3 beat ($2.27 EPS +34% YoY, guide raised $8.40–$8.45); analyst avg target $254 | ~$254 (+20%) | 2:1 |
+| 2026-11-30 | CVX | LONG | 80 | $215.50 | FILLED | 10% GTC (order b307f84f; HWM $213.49; stop $192.141; exp 2027-02-26; buf 10.0%) | OPEC+ steady (no hike Nov 29); WTI $84.14 (above $82 gate); Q3 beat $5.28 EPS; Venezuela expansion; Energy sector #1 YTD (+42.3%) | ~$258 (+20%) | 2:1 |
+
+_Midday Nov 30: CVX stop placed. No triggers. HON HOLD (+6.16%, buf 6.97%). CVX HOLD (−0.93%, buf 10.0%). Equity $94,341. Next: EOD snapshot + confirm FOMC blackout Dec 2._
