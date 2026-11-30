@@ -7629,3 +7629,15 @@ _Midday Nov 27 (Black Friday): No actions. HON HOLD (+7.22%, buf 7.89%). Equity 
 | 2026-11-30 | CVX | LONG | 80 | $215.50 | FILLED | 10% GTC (order b307f84f; HWM $213.49; stop $192.141; exp 2027-02-26; buf 10.0%) | OPEC+ steady (no hike Nov 29); WTI $84.14 (above $82 gate); Q3 beat $5.28 EPS; Venezuela expansion; Energy sector #1 YTD (+42.3%) | ~$258 (+20%) | 2:1 |
 
 _Midday Nov 30: CVX stop placed. No triggers. HON HOLD (+6.16%, buf 6.97%). CVX HOLD (−0.93%, buf 10.0%). Equity $94,341. Next: EOD snapshot + confirm FOMC blackout Dec 2._
+
+---
+
+### Nov 30 — EOD Snapshot (Day 152, Monday)
+**Portfolio:** $94,505.15 | **Cash:** $59,501.77 (63.0%) | **Day P&L:** −$286.54 (−0.30%) | **Phase P&L:** −$5,494.85 (−5.49%)**
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| CVX | 80 | $215.50 | $213.36 | +0.43% | −$171.20 (−0.99%) | 10% trail GTC (order b307f84f; HWM $213.85; stop $192.465; exp 2027-02-26) |
+| HON | 79 | $211.95 | $227.02 | −0.64% | +$1,190.53 (+7.11%) | 10% trail GTC (order 8303e452; HWM $232.58; stop $209.322; exp Dec 23) |
+
+**Notes:** Day 152 closed with the first active session of Week 31. CVX entered at the open (80 shares, $215.50), with a 10% GTC trailing stop confirmed at midday (HWM now $213.85, stop $192.465 per EOD orders). CVX settled at $213.36 (−0.99% from entry, −$171.20 unrealized) — normal day-1 volatility; thesis intact (OPEC+ steady, WTI above $82, Q3 beat). HON pulled back −0.64% to $227.02 but remains +7.11% unrealized above $211.95 entry; trailing stop HWM $232.58, stop $209.322 (buffer 7.80% — healthy). Day P&L −$286.54 (−0.30%) driven by modest declines in both positions. Phase P&L −$5,494.85 (−5.49%) vs. $100,000 starting equity. Weekly trade count: 1/3. FOMC blackout window opens Dec 2 — no new entries Dec 2 through decision day. Monitor both stops; no manual action required tonight.
