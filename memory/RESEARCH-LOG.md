@@ -12532,3 +12532,56 @@ _Sources: Alpaca API (live); TokenPost/Mitrade/FinScans Nov 27 2026 (WTI/Brent);
 - None
 
 _Midday Nov 27 (Black Friday): No actions. HON HOLD (+7.22%, buf 7.89%). Equity ~$94,695. Next window: Mon Dec 1._
+
+---
+
+## 2026-11-30 — Pre-market Research (Day 152, Monday — First full day post-Thanksgiving)
+
+### Account
+- Equity: $94,816.97
+- Cash: $76,741.77 (81.0%)
+- Deployed: $18,075.20 (19.1%)
+- Daytrade count: 0
+- Weekly new entries: 0/3
+- Phase P&L: −$5,183.03 (−5.18% vs $100,000 starting equity)
+
+### Positions
+| Ticker | Shares | Entry | Now | Unrealized | Stop | Buffer |
+|--------|--------|-------|-----|------------|------|--------|
+| HON | 79 | $211.95 | $228.80 | +$1,331.15 (+7.95%) | GTC 8303e452, trail 10%, HWM $232.58, stop $209.322, exp Dec 23 | 8.56% ✓ |
+
+### Market Context
+- WTI / Brent: WTI ~$84.14 / Brent ~$91–$96 (US-Iran war supply premium; oil −~20% from Oct highs, mild recovery)
+- S&P 500 futures: +1.6% premarket (~7,370 est; Nov 27 close ~7,250)
+- VIX: ~23.8 (down from 26.80 on Nov 27 — elevated but falling)
+- 10Y yield: ~5.10% (last confirmed Nov 13; monitoring — P/E >40 growth gate still likely active)
+- OPEC+ Nov 29 outcome: **NO production change**; 2027 targets deferred to June 2027 — CVX/XOM binary gate CLEARED ✓
+- Economic calendar today: No major releases. Week ahead: ADP Dec 2, NFP Dec 4 (est 90k jobs / 4.1% UR), FOMC Dec 8–9
+- Earnings before open: None for held/watchlist names
+- Sector YTD (as of Nov 13): Energy +42.3% (#1), Technology +18.0% (#2), Industrials +6.84%
+- HON news: AI platform rollout; $0.70 dividend payable Dec 4; Q4 earnings Jan 28, 2027 (EPS est $2.45); 7 insider sales, 0 buys — monitor
+- CVX news: Q3 beat ($5.28 adj EPS vs $4.86 exp, revenue $65B vs $61.3B exp); Venezuela expanded acreage (potential 2× production over 5 years); $1.78 dividend Dec 10
+
+### Trade Ideas
+1. **CVX — BUY ~$18K, ACTIONABLE TODAY** — OPEC+ steady (no production hike), WTI $84 (above $82 gate), Q3 EPS beat (+8.6%), Venezuela expansion optionality. All entry gates cleared. Size ~83 shares @~$218 est (~$18,094; 19.1% equity). Stop: 10% trailing GTC. Target: +20% (~$262). R:R: 2:1. FOMC blackout starts Dec 2 — today is LAST window until Dec 10.
+2. **XOM — secondary energy option** — Same WTI/OPEC+ thesis; compare chart vs CVX at open; execute whichever shows stronger momentum/setup. Do not take both (would over-concentrate energy).
+3. **HON — HOLD** — Buffer 8.56% ✓, thesis intact, $0.70 dividend Dec 4 credited, GTC stop confirmed active. No tightening needed (<15% threshold $243.74). Renew GTC by Dec 20 (Dec 10 window post-FOMC sufficient).
+
+### Risk Factors
+- VIX ~23.8: Elevated; US-Iran war premium — tail risk of sudden de-escalation collapsing oil
+- Oil −20% in November: Recovery at $84 but trend still down from Oct highs; WTI must hold >$82 for energy thesis
+- FOMC blackout Dec 2: TODAY is the last new-entry window; no entries Dec 2 through Dec 9 (earliest: Dec 10)
+- Deployment 19%: Severely underpowered — must deploy CVX today or wait 10+ days; risk of missing energy rally
+- SPX futures +1.6%: Risk-on gap-up may push CVX entry price higher intraday; use limit near open price
+- HON insider selling (7 sales, 0 buys last 6 months): Bearish signal to monitor; no sell trigger yet
+- Iraq seeking higher OPEC+ quota: Could signal future supply increase — bearish for oil medium-term
+
+### Decision
+**TRADE — CVX (pending gate confirmation at open)**
+- Action 1: At open, pull CVX and XOM live quotes; execute stronger chart/momentum (~$18K)
+- Action 2: Place 10% trailing stop GTC immediately post-fill
+- Action 3: Confirm CVX P/E well under 40 (yield gate does NOT apply to energy stocks)
+- Action 4: HON HOLD; note $0.70 dividend Dec 4
+- Blackout note: FOMC window closes Dec 2 — this is the only remaining entry before Dec 10
+
+_Sources: Alpaca API live; FinScans Nov 30 2026 (WTI $84.14); Arbiterz Nov 30 2026 (Brent $96.22); Bloomberg/USNews Nov 29 2026 (OPEC+ deferred); Newsquawk Oct 30 2026 (CVX Q3); Tapeboard Nov 13 2026 (sector YTD); Regards of Wall Street Nov 30 2026 (SPX futures +1.6%, VIX 23.81); Kiplinger (ADP Dec 2, NFP Dec 4); FinancialContent (HON div $0.70 Dec 4)_
