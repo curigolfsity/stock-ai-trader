@@ -314,3 +314,7 @@ Decision: HOLD (XOM buf critical 3.28%)
 Ideas: LMT CANCELLED (Dems won), FSLR/NEE watch (clean energy IRA), MPC deferred
 Market: SPX futures mixed post-election, VIX ~20, Oil WTI ~2-73
 Risks: XOM buf $0.50 above cut trigger $174.90; oil further decline; LMT thesis dead
+
+---
+## 2026-11-30 12:36 UTC (fallback — no notification service configured)
+CVX 80 shares BUY queued at market open (~25 est). OPEC+ steady, WTI 4, Q3 beat. 10% trail stop to be placed at midday upon fill. Weekly: 1/3 trades. HON HOLD +7.79%.
