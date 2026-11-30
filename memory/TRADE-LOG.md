@@ -7549,3 +7549,49 @@ _Midday Nov 27 (Black Friday): No actions. HON HOLD (+7.22%, buf 7.89%). Equity 
 |--------|--------|-------|-------|---------|----------------|------|
 | HON | 79 | $211.95 | $228.09 | +1.33% | +$1,275.06 (+7.62%) | 10% GTC 8303e452 (HWM $232.58, stop $209.322, buf 8.23%) |
 **Notes:** Day 151 (Friday, Nov 27 — Black Friday). Market closed early at 1pm ET — no trades. HON +1.33% to $228.09, unrealized +$1,275.06 (+7.62%), stop buffer 8.23% — healthy. Weekly new entries: 0/3. Deployment 19.0% — severely underpowered (target 75–85%). Next window: Mon Dec 1 — (1) renew HON GTC stop (expires Dec 23); (2) check OPEC+ Nov 29 outcome; if no production hike surprise AND oil >$82 AND VIX <25 → evaluate CVX entry (~$18K, stop 10% trail GTC, target +20%, R:R 2:1). FOMC blackout begins Dec 2 — Dec 1 is ONLY entry window this week. Phase P&L −$5,239.12 (−5.24%).
+
+---
+
+### Market-Open Execution — 2026-11-30 (Day 152, Monday)
+
+#### Account (pre-open, 7:34 AM ET)
+| Field | Value |
+|-------|-------|
+| Equity | $94,789.32 |
+| Cash | $76,741.77 (81.0%) |
+| Deployed | $18,047.55 (19.0%) |
+| Daytrade count | 0 |
+| Weekly new entries | 0/3 |
+
+#### Positions (pre-open)
+| Ticker | Shares | Entry | Now | Unrealized | Stop | Buffer |
+|--------|--------|-------|-----|------------|------|--------|
+| HON | 79 | $211.95 | $228.45 | +$1,303.50 (+7.79%) | GTC 8303e452 trail 10%, HWM $232.58, stop $209.322, exp Dec 23 | 8.56% ✓ |
+
+#### STEP 3 — Gate Check (CVX)
+- Positions after fill: 2 ≤ 6 ✓
+- Trades this week: 0 → 1 ≤ 3 ✓
+- Position cost: 80 × ~$225 = ~$18,000 = 19.0% equity ✓ (< 20%)
+- Catalyst: OPEC+ Nov 29 — NO production hike; WTI $84.14 (> $82 gate); CVX Q3 beat ($5.28 adj EPS vs $4.86 exp); Venezuela expansion optionality ✓
+- Daytrade gate: buy-and-hold overnight, not a daytrade ✓
+- Yield gate: CVX P/E ~12-14 (NOT >40) — does not apply ✓
+- FOMC window: blackout Dec 2; today Nov 30 is clear ✓
+- OPEC+ binary: Resolved Nov 29 (no hike) ✓
+
+#### STEP 4 — Order Placed
+| Ticker | Order ID | Side | Qty | Type | TIF | Status |
+|--------|----------|------|-----|------|-----|--------|
+| CVX | f13e3bf3-40a5-456f-9450-f78cd0c79d98 | BUY | 80 | MARKET | DAY | PENDING_NEW (queued for 9:30 AM ET open) |
+
+#### STEP 5 — Trailing Stop
+- **PENDING** — 10% trailing stop GTC to be placed at midday upon fill confirmation
+- If PDT-blocked: fixed stop 10% below entry price
+- Midday scan MUST place this stop
+
+#### Open Positions Table (updated)
+| Date | Ticker | Side | Shares | Avg Entry | Status | Trail Stop | Thesis | Target | R:R |
+|------|--------|------|--------|-----------|--------|------------|--------|--------|-----|
+| 2026-09-24 | HON | LONG | 79 | $211.95 | FILLED | 10% GTC (order 8303e452; HWM $232.58; stop $209.322; exp Dec 23) | Industrial automation post-spinoff; Q3 beat ($2.27 EPS +34% YoY, guide raised $8.40–$8.45); analyst avg target $254 | ~$254 (+20%) | 2:1 |
+| 2026-11-30 | CVX | LONG | 80 | PENDING FILL | PENDING | 10% trail GTC — to be placed at midday | OPEC+ steady (no hike Nov 29); WTI $84.14 (above $82 gate); Q3 beat $5.28 EPS; Venezuela expansion; Energy sector #1 YTD (+42.3%); FOMC last window | ~+20% (target ~$270 est) | 2:1 |
+
+**Stop placement reminder (midday):** Confirm CVX fill price → place trailing_stop 10% GTC immediately.
