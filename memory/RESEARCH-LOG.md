@@ -12619,3 +12619,73 @@ _Sources: Alpaca API live; FinScans Nov 30 2026 (WTI $84.14); Arbiterz Nov 30 20
 - CVX GTC trailing stop placed (order b307f84f) — only action
 
 _Midday Nov 30: Stop placed for CVX. No triggers. HON HOLD. CVX HOLD. FOMC blackout Dec 2 — no new entries until Dec 10._
+
+---
+
+## Pre-Market Research — 2026-12-01 (Day 153, Tuesday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $94,530.25 |
+| Cash | $59,501.76 (63.0%) |
+| Deployed | $35,028.49 (37.0%) |
+| Weekly trades used | 1/3 (CVX Nov 30) |
+| Daytrade count | 0 |
+| Phase P&L | −$5,469.75 (−5.47%) |
+
+### Positions
+| Ticker | Shares | Entry | Now | Unrealized | Stop | Buffer | Alert |
+|--------|--------|-------|-----|------------|------|--------|-------|
+| HON | 79 | $211.95 | $226.71 | +$1,166 (+6.96%) | GTC 8303e452, trail 10%, HWM $232.58, stop $209.322, exp **Dec 23** | 7.91% | ⚠️ STOP EXPIRES DEC 23 — renew Dec 10 |
+| CVX | 80 | $215.50 | $213.98 | −$122 (−0.71%) | GTC b307f84f, trail 10%, HWM $213.85, stop $192.465, exp 2027-02-26 | 10.03% | WTI at gate ($82) — monitor |
+
+### Market Context
+- **WTI:** ~$82.40–$83.60 (at the $82 gate for CVX thesis; prior session ~$83.60)
+- **Brent:** ~$89–$96 (source variance; likely ~$90)
+- **S&P 500 Futures:** ES +0.23% (~7,368); prior close 7,344.73 (+0.65%); 3rd consecutive monthly loss in Nov
+- **VIX:** ~21.96 (down ~7.77% from 23.81; still elevated but improving)
+- **Market tone:** AI trade rebounding (Nvidia CEO Jensen Huang testimony to Congress); chip stocks (MU +4%) recovering; risk-on tilt but cautious
+
+### Economic Calendar Today
+| Time ET | Event | Notes |
+|---------|-------|-------|
+| 9:45 AM | S&P Global Mfg PMI (Nov final) | — |
+| 10:00 AM | ISM Manufacturing PMI (Nov) | — |
+| 10:00 AM | JOLTS Job Openings | — |
+| After close | MDB, OKTA, MRVL earnings | Not in portfolio |
+| Fri Dec 4 | NFP / Employment Situation | Key macro |
+
+- **FOMC:** Rate decision Dec 8–9; markets pricing near-certain **rate hike** (risk-off for high-multiple names). FOMC blackout starts **tomorrow Dec 2** — today is the LAST window for new entries until Dec 10.
+
+### Sector Momentum (YTD as of Aug 2026 — most recent available)
+- Energy: **+39–42% (#1)**
+- Technology: **+18–27% (#2)**
+- Industrials: **+6–7% (#3)**
+- Comms/Consumer: mixed
+
+### News on Held Tickers
+- **CVX:** No December news found. Q3 adj EPS $5.28 (beat $4.86 est). $1.78 div payable Dec 10. WTI at ~$82 gate — thesis intact but marginal. No negative catalyst.
+- **HON:** No December-specific news. Spin-off complete (renamed Honeywell Technologies, keeps HON). Goldman Sachs PT cut to $257 (from $276, Jul 2026). Q4 earnings Jan 28, 2027 (est $2.45 EPS). Insider selling pattern (7 sales, 0 buys) continues — bearish signal to monitor.
+
+### Trade Ideas
+1. **HON — HOLD** — +6.96% unrealized; below +15% tighten threshold ($243.74); buffer 7.91%. ⚠️ **CRITICAL ACTION: GTC stop (order 8303e452) expires Dec 23 — MUST renew on Dec 10 (first post-FOMC window).** No new buys (at position already).
+2. **CVX — HOLD** — WTI at $82 gate (marginal); buffer 10.03% healthy; $1.78 div Dec 10 accruing. FOMC blackout starts tomorrow — hold through Dec 9. No thesis break.
+3. **New position (defer)** — Deployment at 37% (target 75–85%); room for 3–4 more positions. However: FOMC blackout Dec 2–9, potential rate hike Dec 8–9, VIX still elevated. Best opportunity window opens Dec 10. Next scan: post-FOMC Dec 10.
+
+### Risk Factors
+- **FOMC rate hike Dec 8–9:** Markets pricing hike — bearish for high-P/E names; hold-only mode for growth names (P/E >40); CVX not affected (energy/value)
+- **WTI at gate:** ~$82 — if WTI breaks below $82, CVX thesis weakens; watch closely
+- **HON stop expiry Dec 23:** Must renew in Dec 10 window or position is unprotected after Dec 23
+- **Deployment 37%:** Severely underpowered vs 75–85% target; FOMC blackout forces 10-day wait
+- **VIX ~22:** Still elevated; market remains fragile; 3 consecutive monthly losses in SPX
+- **HON insider selling:** 7 sales, 0 buys — monitor for acceleration
+
+### Decision
+**HOLD — no new trades today**
+- FOMC blackout starts tomorrow (Dec 2); no compelling entry catalyst to justify last-minute trade
+- Potential rate hike Dec 8–9 creates adverse macro environment
+- Both positions intact and within normal parameters
+- **Action item Dec 10:** Renew HON GTC stop + evaluate new positions post-FOMC
+
+_Sources: Alpaca API live; Yahoo Finance Dec 1 2026 live blog (SPX futures +0.23%, ES 7,367.75); JournalArta Nov 30 2026 (VIX 23.00→21.96); OilPriceAPI Nov 30 2026 (WTI ~$83.60); Seoul Economic Daily Dec 1 2026 (AI rebound); financecalendar.com (ISM/JOLTS Dec 1); Money.com (Energy/Industrial YTD); ChartRow Aug 2026 (sector YTD); Finviz/Oilandgas360 (CVX Q3 Oct 30 2026); Finviz (HON news)_
