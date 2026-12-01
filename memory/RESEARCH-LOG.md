@@ -12689,3 +12689,9 @@ _Midday Nov 30: Stop placed for CVX. No triggers. HON HOLD. CVX HOLD. FOMC black
 - **Action item Dec 10:** Renew HON GTC stop + evaluate new positions post-FOMC
 
 _Sources: Alpaca API live; Yahoo Finance Dec 1 2026 live blog (SPX futures +0.23%, ES 7,367.75); JournalArta Nov 30 2026 (VIX 23.00→21.96); OilPriceAPI Nov 30 2026 (WTI ~$83.60); Seoul Economic Daily Dec 1 2026 (AI rebound); financecalendar.com (ISM/JOLTS Dec 1); Money.com (Energy/Industrial YTD); ChartRow Aug 2026 (sector YTD); Finviz/Oilandgas360 (CVX Q3 Oct 30 2026); Finviz (HON news)_
+
+### Afternoon Addendum — 2026-12-01 Midday Scan (~12:00 PM ET)
+- **HON** up +2.39% intraday to $233.64; no specific catalyst found — broad AI/industrials risk-on tone (Nvidia/MU rebound). Trailing stop auto-tracked to HWM $233.65, stop $210.285 (10.0% buffer). +10.23% from entry; below +15% tighten threshold ($243.74). Thesis intact. HOLD.
+- **CVX** up +1.09% intraday to $214.32; no negative news. WTI EIA 2026 forecast $88/bbl supports thesis above $82 gate. Buffer 8.66%. Thesis intact. HOLD.
+- **Account:** Equity $95,079.98 | Day P&L +$592.80 (+0.63%) | Deployed 37.4%.
+- **No actions taken.** FOMC blackout starts Dec 2 — no new entries until Dec 10.

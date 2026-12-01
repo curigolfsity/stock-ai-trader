@@ -7641,3 +7641,38 @@ _Midday Nov 30: CVX stop placed. No triggers. HON HOLD (+6.16%, buf 6.97%). CVX 
 | HON | 79 | $211.95 | $227.02 | −0.64% | +$1,190.53 (+7.11%) | 10% trail GTC (order 8303e452; HWM $232.58; stop $209.322; exp Dec 23) |
 
 **Notes:** Day 152 closed with the first active session of Week 31. CVX entered at the open (80 shares, $215.50), with a 10% GTC trailing stop confirmed at midday (HWM now $213.85, stop $192.465 per EOD orders). CVX settled at $213.36 (−0.99% from entry, −$171.20 unrealized) — normal day-1 volatility; thesis intact (OPEC+ steady, WTI above $82, Q3 beat). HON pulled back −0.64% to $227.02 but remains +7.11% unrealized above $211.95 entry; trailing stop HWM $232.58, stop $209.322 (buffer 7.80% — healthy). Day P&L −$286.54 (−0.30%) driven by modest declines in both positions. Phase P&L −$5,494.85 (−5.49%) vs. $100,000 starting equity. Weekly trade count: 1/3. FOMC blackout window opens Dec 2 — no new entries Dec 2 through decision day. Monitor both stops; no manual action required tonight.
+
+---
+
+### Midday Scan — 2026-12-01 (Day 153, Tuesday)
+
+**Account (midday ~12:00 PM ET):** Equity $95,079.98 | Cash $59,501.76 (62.6%) | Deployed $35,578.22 (37.4%) | Day P&L +$592.80 (+0.63%) | Weekly trades: 1/3 | Daytrade count: 0
+
+#### STEP 3 — Cut at −7%
+- CVX unrealized_plpc −0.548%: NOT triggered ✓
+- HON unrealized_plpc +10.234%: NOT triggered ✓
+
+#### STEP 4 — Stop Tighten
+- HON +10.234%: below +15% threshold ($243.74) — no tightening ✓
+- CVX −0.548%: no tightening ✓
+- HON GTC 8303e452 auto-tracking: HWM $233.65, stop $210.285, buffer 10.0% ✓
+- CVX GTC b307f84f: HWM $217.50, stop $195.75, buffer 8.66% ✓
+
+#### STEP 5 — Thesis Check
+- **HON:** INTACT — $233.64, +2.39% intraday; no specific catalyst found; broad AI/industrials risk-on tone; spin-off thesis unchanged; stop auto-tracking to new HWM. HOLD.
+- **CVX:** INTACT — $214.32, +1.09% intraday; WTI EIA 2026 forecast $88/bbl (above $82 gate); no negative catalyst. HOLD.
+
+#### STEP 6 — Research Note
+- HON up +2.39% today with no specific catalyst found (broad market risk-on; AI rebound lifting industrials). No thesis break.
+- FOMC blackout starts Dec 2 tomorrow — no new entries.
+
+#### Actions Taken
+- None. Both trailing stops auto-tracking. No manual intervention required.
+
+#### Open Positions (updated)
+| Date | Ticker | Side | Shares | Avg Entry | Status | Trail Stop | Thesis | Target | R:R |
+|------|--------|------|--------|-----------|--------|------------|--------|--------|-----|
+| 2026-09-24 | HON | LONG | 79 | $211.95 | FILLED | 10% GTC (order 8303e452; HWM $233.65; stop $210.285; exp **Dec 23** ⚠️) | Industrial automation post-spinoff; Q3 beat ($2.27 EPS +34% YoY, guide raised $8.40–$8.45); analyst avg target $254 | ~$254 (+20%) | 2:1 |
+| 2026-11-30 | CVX | LONG | 80 | $215.50 | FILLED | 10% GTC (order b307f84f; HWM $217.50; stop $195.75; exp 2027-02-26) | OPEC+ steady (no hike Nov 29); WTI above $82 gate; Q3 beat $5.28 EPS; Venezuela expansion | ~$258 (+20%) | 2:1 |
+
+_Midday Dec 1: No triggers. HON HOLD (+10.23%, buf 10.0%). CVX HOLD (−0.548%, buf 8.66%). Equity $95,080. FOMC blackout Dec 2–9. ⚠️ Renew HON stop Dec 10._
