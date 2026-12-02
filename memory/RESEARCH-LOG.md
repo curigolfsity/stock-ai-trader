@@ -12695,3 +12695,66 @@ _Sources: Alpaca API live; Yahoo Finance Dec 1 2026 live blog (SPX futures +0.23
 - **CVX** up +1.09% intraday to $214.32; no negative news. WTI EIA 2026 forecast $88/bbl supports thesis above $82 gate. Buffer 8.66%. Thesis intact. HOLD.
 - **Account:** Equity $95,079.98 | Day P&L +$592.80 (+0.63%) | Deployed 37.4%.
 - **No actions taken.** FOMC blackout starts Dec 2 — no new entries until Dec 10.
+
+---
+
+## Pre-Market Research — 2026-12-02 (Day 154, Wednesday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $95,329.54 |
+| Cash | $59,501.76 (62.4%) |
+| Deployed | $35,827.78 (37.6%) |
+| Weekly trades used | 1/3 (CVX Nov 30) |
+| Daytrade count | 0 |
+| Phase P&L | −$4,670.46 (−4.67%) |
+
+### Positions
+| Ticker | Shares | Entry | Now | Unrealized | Stop | Buffer | Alert |
+|--------|--------|-------|-----|------------|------|--------|-------|
+| CVX | 80 | $215.50 | $216.16 | +$52.80 (+0.31%) | GTC b307f84f, trail 10%, HWM $217.50, stop $195.75, exp 2027-02-26 | 9.4% | WTI surged ~$86-87 on Iran/Hormuz — thesis strengthened |
+| HON | 79 | $211.95 | $234.62 | +$1,790.93 (+10.70%) | GTC 8303e452, trail 10%, HWM $235.82, stop $212.238, exp **Dec 23** | 9.5% | ⚠️ STOP EXPIRES DEC 23 — renew Dec 10 |
+
+### Market Context
+- **WTI:** ~$86.30–$87.25 (↑ sharply from ~$83; Iran attacks on Strait of Hormuz tankers driving supply fears; well above $82 CVX thesis gate)
+- **Brent:** ~$94.54–$97.14
+- **S&P 500:** Dec 1 close 7,404.20 (+0.81%); futures ~7,403 (−0.17% premarket Dec 2)
+- **VIX:** ~17.20 as of Oct 29 (trending down from ~22 in Nov; improving risk tone)
+- **Market tone:** Oil spike on geopolitical risk; broad market flat/slight pullback premarket; ADP employment report today at 8:15 AM ET
+
+### Economic Calendar Today (Dec 2)
+| Time ET | Event | Notes |
+|---------|-------|-------|
+| 8:15 AM | ADP Employment Report (Nov) | Key labor market read |
+| 10:00 AM | County Employment & Wages Q2 2026 | Minor |
+| Fri Dec 4 | NFP / Employment Situation (Nov) | Major market mover |
+| Thu Dec 10 | CPI November | Key inflation data; first day post-FOMC blackout |
+| Dec 8–9 | FOMC Rate Decision | Blackout in effect NOW |
+
+### News on Held Tickers
+- **CVX:** WTI rallied to ~$86.30 on Iran attacks on Hormuz tankers (Dec 1–2). Strait of Hormuz supply disruption fears intensifying. CVX thesis well-supported above $82 gate. No negative catalyst. Stop HWM $217.50 — will auto-track if price rises. HOLD.
+- **HON:** No December 2026 specific news. Last data: Nov 2026 at ~$228 (since recovered to $234.62). Stop auto-tracked to new HWM $235.82. No thesis break. ⚠️ GTC order 8303e452 expires Dec 23 — MUST renew on Dec 10.
+
+### Trade Ideas (all deferred — FOMC blackout)
+1. **CVX — HOLD** | Iran/Hormuz oil spike bullish; WTI at ~$87 well above $82 gate; +0.31% from entry, stop auto-tracking. No manual action needed.
+2. **HON — HOLD** | +10.70% from entry; below +15% tighten threshold ($243.74); buffer 9.5% healthy. No manual action needed.
+3. **New positions (defer to Dec 10)** | FOMC blackout blocks new entries today through ~Dec 9. Post-FOMC window opens Dec 10. Deployment at 37.6% (target 75–85%) — room for 3–4 more positions. Priority: energy (sector #1 YTD, oil thesis intact), industrials/tech names with specific catalysts.
+
+### Risk Factors
+- **Iran/Hormuz escalation:** WTI spike could mean geopolitical risk premium — price reversal if de-escalation; also could keep going higher
+- **ADP 8:15 AM:** Strong jobs print → Fed more hawkish → risk-off for growth; watch market reaction
+- **FOMC blackout (Dec 2–9):** No new entries — hold-only mode
+- **HON stop expiry Dec 23:** Must renew order 8303e452 on Dec 10 (first post-FOMC session)
+- **NFP Dec 4:** Major volatility event — monitor both positions
+- **Deployment 37.6%:** Significantly below 75–85% target; remediation window opens Dec 10
+- **CVX vs. oil reversal:** If Iran situation de-escalates rapidly, WTI could retrace; watch $82 gate
+
+### Decision
+**HOLD — FOMC blackout, no new trades today**
+- FOMC blackout (Dec 2 through decision ~Dec 9) blocks any new entries per strategy rule
+- Both positions intact; no -7% cut triggers; no stop tighten triggers
+- WTI surge strengthens CVX thesis; HON holding above $234
+- **Dec 10 action items:** (1) Renew HON GTC stop (order 8303e452); (2) Evaluate 3–4 new positions to reach 75–85% deployment target; (3) Energy sector names with Hormuz/OPEC catalyst
+
+_Sources: Alpaca API live; FinScans Dec 2 2026 (WTI $86.30, Hormuz); Rigzone Dec 1 2026 (oil rising); CNBC Dec 1 2026 (SPX 7,404.20); BLS Dec 2026 schedule; FinanceCalendar.com (FOMC Dec 8–9, CPI Dec 10)_
