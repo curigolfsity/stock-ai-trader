@@ -12758,3 +12758,69 @@ _Sources: Alpaca API live; Yahoo Finance Dec 1 2026 live blog (SPX futures +0.23
 - **Dec 10 action items:** (1) Renew HON GTC stop (order 8303e452); (2) Evaluate 3–4 new positions to reach 75–85% deployment target; (3) Energy sector names with Hormuz/OPEC catalyst
 
 _Sources: Alpaca API live; FinScans Dec 2 2026 (WTI $86.30, Hormuz); Rigzone Dec 1 2026 (oil rising); CNBC Dec 1 2026 (SPX 7,404.20); BLS Dec 2026 schedule; FinanceCalendar.com (FOMC Dec 8–9, CPI Dec 10)_
+
+---
+
+## Pre-Market Research — 2026-12-03 (Day 155, Thursday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $95,158.89 |
+| Cash | $59,501.76 (62.5%) |
+| Deployed | $35,657.13 (37.5%) |
+| Weekly trades used | 1/3 |
+| Daytrade count | 0 |
+| Phase P&L | −$4,841.11 (−4.84%) |
+| Day P&L (vs Dec 2 close) | −$282.37 (−0.30%) |
+
+### Positions
+| Ticker | Shares | Entry | Now | Unrealized | Stop | Buffer | Alert |
+|--------|--------|-------|-----|------------|------|--------|-------|
+| CVX | 80 | $215.50 | $214.57 | −$74.40 (−0.43%) | GTC b307f84f, trail 10%, HWM $217.83, stop $196.047, exp 2027-02-26 | 8.6% | OPEC/Iraq friction — monitor |
+| HON | 79 | $211.95 | $234.07 | +$1,747.48 (+10.44%) | GTC 8303e452, trail 10%, HWM $237.47, stop $213.723, exp **Dec 23** | 8.7% | ⚠️ STOP EXPIRES DEC 23 — renew Dec 10 |
+
+### Market Context
+- **WTI:** ~$85.55–$87.50 range Dec 2 (Dec 1 close $86.41); Hormuz attack supply premium intact; Iraq reportedly considering suspending OPEC membership — bearish supply risk medium-term
+- **Brent:** ~$94.79 (Dec 1 close); elevated on Middle East tensions
+- **S&P 500:** SPX 7,415–7,420 range est. (Dec 2 close ~$95,441 equity level context); no Dec 3 premarket data retrieved
+- **VIX:** ~17 (last confirmed Oct 29; market tone improving/stable)
+- **FOMC:** Dec 8–9 meeting, rate decision Dec 9 at 2:00 PM ET; blackout in effect now through Dec 9; current rate 3.75%–4.00% (held at Oct 28 meeting 10-2 vote)
+- **Sector momentum:** Energy #1 YTD (est. +20–42% range depending on snapshot); Industrials/Healthcare/Financials leading mid-year; Tech lagging YTD
+
+### Economic Calendar Today (Dec 3)
+| Time ET | Event | Notes |
+|---------|-------|-------|
+| 8:30 AM | Weekly Jobless Claims | Key labor health read |
+| Fri Dec 4 | NFP / Employment Situation (Nov) | Major market mover — watch both positions |
+| Dec 8–9 | FOMC Rate Decision | Blackout in effect; hold-only |
+| Thu Dec 10 | CPI November | Key inflation data; first day post-FOMC blackout |
+
+### News on Held Tickers
+- **CVX:** "Chevron continues to look at new opportunities in Middle East" (Dec 6 headline sighted — confirmed geo-expansion thesis). No negative catalyst. OPEC/Iraq friction watch: if Iraq exits OPEC, global supply coordination weakens → medium-term bearish for oil but short-term reaction uncertain. CVX stop HWM $217.83, stop $196.047 auto-tracking. HOLD.
+- **HON:** No December 2026 specific catalyst found. Spin-off completed June 29 (Aerospace separated; HON now = Honeywell Technologies, industrial/building automation focus — CONFIRMS original thesis). Q2 profit surged, FY26 guidance raised. RBC target $275, BMO positive. Analyst avg ~$275. HWM updated to $237.47 (stop $213.723, buffer 8.7%). HOLD.
+
+### Trade Ideas (all deferred — FOMC blackout through Dec 9)
+1. **CVX — HOLD** | WTI ~$86 above $82 gate; Hormuz premium intact; OPEC/Iraq watch; buffer 8.6% healthy; thesis intact
+2. **HON — HOLD** | +10.44% unrealized; spin-off thesis confirmed; stop auto-tracking to new HWM $237.47; buffer 8.7%; below +15% tighten threshold
+3. **New positions (defer to Dec 10+):** Deployment at 37.5% — far below 75-85% target; deploy 2–3 positions post-FOMC. Priority sectors: Energy (name with Hormuz/OPEC catalyst distinct from CVX), Industrials/Automation (adjacent to HON thesis), possibly Financials if rate-cut trade materializes Dec 9
+
+### Risk Factors
+- **FOMC blackout (Dec 2–9):** No new entries — hold-only mode
+- **NFP Dec 4:** Strong jobs print → Fed hawkish → risk-off for growth; monitor both positions
+- **OPEC/Iraq friction:** Iraq considering OPEC suspension → structural bearish for oil coordination medium-term; could pressure CVX thesis if WTI breaks below $82 gate
+- **HON stop expiry Dec 23:** ⚠️ CRITICAL — must renew order 8303e452 on Dec 10 (first post-FOMC session)
+- **HON stop expiry buffer 20 days:** If HON stop hits before renewal, position unprotected Dec 23 onward — calendar risk
+- **Deployment 37.5%:** Significantly below 75–85% target; remediation required week of Dec 10
+- **Phase P&L −4.84%:** Recovery in progress; both positions need to continue gains to close gap
+
+### Decision
+**HOLD — FOMC blackout, no new trades today**
+- FOMC blackout (Dec 2 through decision Dec 9) blocks any new entries
+- Both positions intact; no −7% cut triggers; no stop tighten triggers
+- **Dec 10 action items (priority order):**
+  1. Renew HON stop (order 8303e452) — CRITICAL
+  2. Evaluate 2–3 new positions (energy name, industrial/tech name) to reach 75–85% deployment
+  3. Assess FOMC outcome impact on sector positioning
+
+_Sources: Alpaca API (live Dec 3); FXStreet Dec 2 2026 (WTI $85.55 Asian hours); FXEmpire Dec 2026 (Hormuz attacks); FedGazette.com (FOMC Dec 8–9 confirmed); FedRateCalc.com (rate 3.75–4.00%); WebSearch Dec 3 2026 research_
