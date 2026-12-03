@@ -7700,3 +7700,15 @@ _Midday Dec 1: No triggers. HON HOLD (+10.23%, buf 10.0%). CVX HOLD (−0.548%, 
 | HON | 79 | $211.95 | $236.105 | +0.96% | +$1,908.25 (+11.40%) | 10% trail GTC (HWM $236.245; stop $212.6205; exp Dec 23 ⚠️ RENEW POST-FOMC) |
 
 **Notes:** Day 154 closed with both positions advancing on a quiet FOMC-blackout Wednesday. HON pushed to $236.105 (+0.96%), with unrealized P&L now +$1,908.25 (+11.40%); trailing stop auto-tracked to HWM $236.245 (stop $212.6205, buffer 9.97%). CVX recovered to $216.09 (+1.16%), now barely above entry and turning marginally positive (+$47.20, +0.27%); trailing HWM $217.83, stop $196.047 (buffer 9.27%). Day P&L +$371.09 (+0.39%) driven by both positions gaining. Phase P&L −$4,558.74 (−4.56%) vs. $100,000 starting equity — recovery continues. Weekly trade count 1/3; no new trades (FOMC blackout in effect Dec 2 through decision day ~Dec 9–10). ⚠️ Critical: HON stop (order 8303e452) expires Dec 23 — renew immediately after FOMC window closes.
+
+---
+
+### Dec 03 — EOD Snapshot (Day 155, Thursday)
+**Portfolio:** $95,337.71 | **Cash:** $59,501.76 (62.4%) | **Day P&L:** −$103.55 (−0.11%) | **Phase P&L:** −$4,662.29 (−4.66%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| CVX | 80 | $215.50 | $213.69 | −0.92% | −$144.80 (−0.84%) | 10% trail GTC (HWM $217.83; stop $196.047; exp 2027-02-26) |
+| HON | 79 | $211.95 | $237.25 | +0.41% | +$1,998.70 (+11.94%) | 10% trail GTC (HWM $237.53; stop $213.777; exp Dec 23 ⚠️ RENEW POST-FOMC) |
+
+**Notes:** Day 155 closed mixed. HON advanced to $237.25 (+0.41%), with unrealized P&L now +$1,998.70 (+11.94%) — approaching the +12% mark and nearing tighten-to-7% threshold at +15%; trailing stop auto-tracked to new HWM $237.53 (stop $213.777, buffer 9.99%). CVX slipped to $213.69 (−0.92%), remaining modestly underwater at −$144.80 (−0.84%); trailing stop HWM $217.83, stop $196.047 (buffer 8.26%). Day P&L −$103.55 (−0.11%), a minor giveback. Phase P&L −$4,662.29 (−4.66%) vs. $100,000 starting equity. Weekly trade count 1/3; no new trades today (FOMC blackout in effect Dec 2 through decision day ~Dec 9–10). ⚠️ Critical: HON stop (order 8303e452) expires Dec 23 — renew immediately after FOMC window closes.
