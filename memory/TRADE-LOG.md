@@ -7712,3 +7712,39 @@ _Midday Dec 1: No triggers. HON HOLD (+10.23%, buf 10.0%). CVX HOLD (−0.548%, 
 | HON | 79 | $211.95 | $237.25 | +0.41% | +$1,998.70 (+11.94%) | 10% trail GTC (HWM $237.53; stop $213.777; exp Dec 23 ⚠️ RENEW POST-FOMC) |
 
 **Notes:** Day 155 closed mixed. HON advanced to $237.25 (+0.41%), with unrealized P&L now +$1,998.70 (+11.94%) — approaching the +12% mark and nearing tighten-to-7% threshold at +15%; trailing stop auto-tracked to new HWM $237.53 (stop $213.777, buffer 9.99%). CVX slipped to $213.69 (−0.92%), remaining modestly underwater at −$144.80 (−0.84%); trailing stop HWM $217.83, stop $196.047 (buffer 8.26%). Day P&L −$103.55 (−0.11%), a minor giveback. Phase P&L −$4,662.29 (−4.66%) vs. $100,000 starting equity. Weekly trade count 1/3; no new trades today (FOMC blackout in effect Dec 2 through decision day ~Dec 9–10). ⚠️ Critical: HON stop (order 8303e452) expires Dec 23 — renew immediately after FOMC window closes.
+
+---
+
+### Midday Scan — 2026-12-04 (Day 156, Friday)
+
+**Account (midday ~12:00 PM ET):** Equity $95,133.29 | Cash $59,501.76 (62.5%) | Deployed $35,631.53 (37.5%) | Day P&L −$103.15 (−0.11%) | Weekly trades: 1/3 | Daytrade count: 0
+
+#### STEP 3 — Cut at −7%
+- CVX unrealized_plpc −1.856%: NOT triggered ✓
+- HON unrealized_plpc +11.795%: NOT triggered ✓
+
+#### STEP 4 — Stop Tighten
+- HON +11.795%: below +15% threshold ($243.74) — no tightening ✓
+- CVX −1.856%: no tightening ✓
+- HON GTC 8303e452 auto-tracking: HWM $238.66, stop $214.794, buffer 9.35% ✓
+- CVX GTC b307f84f: HWM $217.83, stop $196.047, buffer 7.3% ✓
+
+#### STEP 5 — Thesis Check
+- **CVX:** INTACT — $211.50, −1.86% unrealized; pre-market WTI ~$83.50 (above $82 gate); no negative corporate catalyst found; IEA surplus signal is medium-term bearish but WTI gate not broken; HOLD. ⚠️ Monitor WTI $82 gate closely — if breached intraday, cut position regardless of stop.
+- **HON:** INTACT — $236.95, −0.16% intraday; no negative catalyst; spin-off thesis unchanged; stop auto-tracking to HWM $238.66; HOLD.
+
+#### STEP 6 — Research Note
+- NFP Nov 2026 released 8:30 AM ET today — could not confirm result from WebSearch; no thesis-breaking moves observed in prices.
+- CVX declining modestly (−1.86% unrealized) on potential oil price softness — consistent with IEA surplus signal from pre-market research. WTI gate ($82) not broken per available data.
+- FOMC blackout continues through Dec 9 decision. No new entries permitted.
+
+#### Actions Taken
+- None. No −7% cut triggers. No stop tightening needed. Both trailing stops auto-tracking.
+
+#### Open Positions (updated)
+| Date | Ticker | Side | Shares | Avg Entry | Status | Trail Stop | Thesis | Target | R:R |
+|------|--------|------|--------|-----------|--------|------------|--------|--------|-----|
+| 2026-09-24 | HON | LONG | 79 | $211.95 | FILLED | 10% GTC (order 8303e452; HWM $238.66; stop $214.794; exp **Dec 23** ⚠️) | Industrial automation post-spinoff; Q3 beat ($2.27 EPS +34% YoY, guide raised $8.40–$8.45); analyst avg target $254 | ~$254 (+20%) | 2:1 |
+| 2026-11-30 | CVX | LONG | 80 | $215.50 | FILLED | 10% GTC (order b307f84f; HWM $217.83; stop $196.047; exp 2027-02-26) | OPEC+ steady; WTI above $82 gate; Q3 beat $5.28 EPS; Venezuela expansion | ~$258 (+20%) | 2:1 |
+
+_Midday Dec 4: No triggers. CVX HOLD (−1.86%, buf 7.3%, ⚠️ monitor WTI $82 gate). HON HOLD (+11.80%, buf 9.35%). Equity $95,133. FOMC blackout Dec 2–9. ⚠️ Renew HON stop Dec 10._
