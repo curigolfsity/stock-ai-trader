@@ -7748,3 +7748,15 @@ _Midday Dec 1: No triggers. HON HOLD (+10.23%, buf 10.0%). CVX HOLD (−0.548%, 
 | 2026-11-30 | CVX | LONG | 80 | $215.50 | FILLED | 10% GTC (order b307f84f; HWM $217.83; stop $196.047; exp 2027-02-26) | OPEC+ steady; WTI above $82 gate; Q3 beat $5.28 EPS; Venezuela expansion | ~$258 (+20%) | 2:1 |
 
 _Midday Dec 4: No triggers. CVX HOLD (−1.86%, buf 7.3%, ⚠️ monitor WTI $82 gate). HON HOLD (+11.80%, buf 9.35%). Equity $95,133. FOMC blackout Dec 2–9. ⚠️ Renew HON stop Dec 10._
+
+---
+
+### Dec 04 — EOD Snapshot (Day 156, Friday)
+**Portfolio:** $95,056.08 | **Cash:** $59,501.76 (62.6%) | **Day P&L:** −$281.63 (−0.30%) | **Phase P&L:** −$4,943.92 (−4.94%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| CVX | 80 | $215.50 | $212.09 | −0.11% | −$272.80 (−1.58%) | 10% trail GTC (HWM $217.83; stop $196.047; exp 2027-02-26) |
+| HON | 79 | $211.95 | $235.28 | −0.86% | +$1,843.07 (+11.01%) | 10% trail GTC (HWM $238.66; stop $214.794; exp **Dec 23** ⚠️ RENEW POST-FOMC) |
+
+**Notes:** Day 156 (Friday) closed down modestly on broad end-of-week softness. HON pulled back −0.86% to $235.28 — unrealized P&L remains strong at +$1,843.07 (+11.01%); trailing stop HWM $238.66 (stop $214.794, buffer 9.5%, exp Dec 23 ⚠️ — must renew immediately after FOMC window closes Dec 10). CVX slipped −0.11% to $212.09, holding modestly underwater at −$272.80 (−1.58%); trailing stop HWM $217.83, stop $196.047 (buffer 8.26%, exp 2027-02-26). Day P&L −$281.63 (−0.30%) driven by both positions giving back modest gains. Phase P&L −$4,943.92 (−4.94%) vs. $100,000 starting equity — recovery stalls slightly on the week's final day. Weekly trade count 1/3; no new trades today or this week. FOMC blackout continues through decision day ~Dec 9–10. ⚠️ Critical action item: renew HON stop (order 8303e452) Dec 10 — expiry Dec 23.
