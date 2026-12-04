@@ -12824,3 +12824,72 @@ _Sources: Alpaca API live; FinScans Dec 2 2026 (WTI $86.30, Hormuz); Rigzone Dec
   3. Assess FOMC outcome impact on sector positioning
 
 _Sources: Alpaca API (live Dec 3); FXStreet Dec 2 2026 (WTI $85.55 Asian hours); FXEmpire Dec 2026 (Hormuz attacks); FedGazette.com (FOMC Dec 8–9 confirmed); FedRateCalc.com (rate 3.75–4.00%); WebSearch Dec 3 2026 research_
+
+---
+
+## 2026-12-04 — Pre-Market Research (Day 156, Friday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $95,240.76 |
+| Cash | $59,501.76 (62.5%) |
+| Deployed | $35,739 (37.5%) |
+| Day P&L | +$4.32 (tiny premarket) |
+| Daytrade count | 0 |
+| Weekly trades | 1/3 |
+
+### Positions
+| Ticker | Shares | Entry | Now | Unrealized | Stop | Buffer | Alert |
+|--------|--------|-------|-----|------------|------|--------|-------|
+| CVX | 80 | $215.50 | $212.70 | −$224 (−1.30%) | GTC b307f84f, trail 10%, HWM $217.83, stop $196.047, exp 2027-02-26 | 7.8% | ⚠️ WTI sliding ~$83.50 — approaching $82 gate |
+| HON | 79 | $211.95 | $237.00 | +$1,978.95 (+11.82%) | GTC 8303e452, trail 10%, HWM $238.45, stop $214.605, exp **Dec 23** | 9.5% | ⚠️ STOP EXPIRES DEC 23 — renew Dec 10 |
+
+### Market Context
+- **WTI:** ~$83.50 (FinScans Dec 4; down ~3.5% from Dec 3 on IEA surplus signal); approaching $82 gate for CVX thesis
+- **Brent:** ~$90-$94 est. (IEA flagged global oil supply surplus first time since US-Israel/Iran war — bearish medium-term for oil)
+- **S&P 500 / Futures:** SPX ~7,406 (Dec 3 close); futures pointing slightly lower ~7,345 (−0.94%) ahead of NFP
+- **VIX:** ~17 (last confirmed Oct 29; stable fear regime; market tone calm despite NFP uncertainty)
+- **FOMC:** Dec 8-9 meeting, decision Dec 9 at 2:00 PM ET; blackout in effect now through Dec 9; rate hike (25bps) now priced in for Dec 9; hold-only mode
+- **Sector momentum:** Energy still #1 YTD (~+22% CVX, +24% HON Dow leaders); but oil supply surplus emerging headwind for Energy
+
+### Economic Calendar Today (Dec 4)
+| Time ET | Event | Consensus | Notes |
+|---------|-------|-----------|-------|
+| 8:30 AM | NFP Nov 2026 | ~90K | Down from Oct's 165K; ADP 76K — potential miss; USD reaction key |
+| 8:30 AM | Unemployment Rate | 4.1% held | Steady expected |
+| 8:30 AM | Avg Hourly Earnings | +0.3% MoM | Inflation signal |
+| Dec 8-9 | FOMC Rate Decision | +25bps hike expected | Blackout in effect; no new entries |
+| Dec 10 | CPI November | — | First major data post-FOMC |
+
+### News on Held Tickers
+- **CVX:** WTI declined to ~$83.50 this morning — IEA flagged global oil surplus for first time since Iran war, putting medium-term bearish pressure on Energy sector. CVX still above $82 gate but gap narrowing. No specific CVX corporate news. OPEC+ Nov 29 meeting outcome on 2027 policy — uncertain supply coordination. HOLD but monitor WTI gate.
+- **HON:** No specific Dec 4 catalyst found. HON +23.6% YTD (Dow top performer). Spin-off thesis confirmed. HWM updated to $238.45 (stop $214.605, buffer 9.5%). OpenAI "falls short" headline — possible AI/industrial sector rotation risk. HOLD.
+
+### Trade Ideas (all deferred — FOMC blackout through Dec 9)
+1. **CVX — HOLD** | WTI ~$83.50 above $82 gate (barely); buffer 7.8% healthy; watch IEA surplus signal for thesis break risk; if WTI breaks $82 intraday, consider closing
+2. **HON — HOLD** | +11.82% unrealized; $24 from tighten threshold ($243.74); stop auto-tracking; renew order Dec 10 — CRITICAL
+3. **New positions (defer to Dec 10+):** Post-FOMC deployment plan — target 75-85%; Priority: (a) if rate hike confirmed + guidance hawkish → Financials (bank/insurance); (b) if WTI stabilizes above $85 → second Energy name; (c) if market risk-on post-FOMC → Industrials/Tech growth name
+
+### Risk Factors
+- **NFP miss (<70K):** Recession signal → risk-off → both positions sell; monitor CVX -7% cut trigger
+- **NFP beat (>120K):** Hawkish Fed signal → higher rates → growth names (HON) sell; monitor HON stop
+- **WTI gate breach (<$82):** CVX thesis would break — consider closing position regardless of stop
+- **IEA surplus signal:** Medium-term bearish for Energy; validates potential CVX exit post-FOMC if WTI deteriorates
+- **OpenAI miss:** May ripple into AI-adjacent industrials (HON has AI automation exposure) — monitor
+- **HON stop expiry Dec 23:** CRITICAL — renew Dec 10 (first post-FOMC session) with longer expiry (Feb-Mar 2027)
+- **FOMC blackout (Dec 2–9):** No new entries — hold-only mode
+- **Deployment 37.5%:** Far below 75-85% target; deploy 2-3 positions the week of Dec 10
+
+### Decision
+**HOLD — FOMC blackout, no new trades today**
+- FOMC blackout (Dec 2 through decision Dec 9) blocks any new entries — hard rule
+- Both positions intact; no −7% cut triggers yet (CVX −1.30%, HON +11.82%)
+- NFP at 8:30 AM ET is key — if NFP miss triggers CVX to approach −7% (entry $215.50, cut level $200.42), be ready to cut manually
+- **Dec 10 priority action items (unchanged):**
+  1. ⚠️ Renew HON stop (order 8303e452) — CRITICAL before Dec 23 expiry
+  2. Evaluate 2-3 new positions to reach 75-85% deployment
+  3. Assess FOMC outcome for sector rotation opportunities
+
+_Sources: Alpaca API live Dec 4 2026; FinScans Dec 4 2026 (WTI ~$83.50); newsquawk/fxstreet NFP preview Dec 4; Investing.com SPX futures (~7,345); CNBC/Yahoo Finance market data; AOL/24-7WallSt (HON+CVX YTD leaders 2026)_
+
