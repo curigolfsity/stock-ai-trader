@@ -12893,3 +12893,85 @@ _Sources: Alpaca API (live Dec 3); FXStreet Dec 2 2026 (WTI $85.55 Asian hours);
 
 _Sources: Alpaca API live Dec 4 2026; FinScans Dec 4 2026 (WTI ~$83.50); newsquawk/fxstreet NFP preview Dec 4; Investing.com SPX futures (~7,345); CNBC/Yahoo Finance market data; AOL/24-7WallSt (HON+CVX YTD leaders 2026)_
 
+
+---
+
+## 2026-12-07 Pre-Market Research (Day 157 — Sunday, FOMC Week)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $94,961.26 |
+| Cash | $59,501.76 (62.6%) |
+| Deployed | $35,459.50 (37.4%) ⚠️ BELOW 75-85% TARGET |
+| Day P&L | +$88.24 (+0.09%) vs last close |
+| Weekly trades | 1/3 |
+| Daytrade count | 0 |
+
+### Positions
+| Ticker | Shares | Entry | Now | Unrealized | Stop | Buffer | Alert |
+|--------|--------|-------|-----|------------|------|--------|-------|
+| CVX | 80 | $215.50 | $213.65 | −$148 (−0.86%) | GTC b307f84f, trail 10%, HWM $217.83, stop $196.047, exp 2027-02-26 | 8.5% | Div $1.78/sh payable Dec 10; monitor WTI $82 gate |
+| HON | 79 | $211.95 | $232.50 | +$1,623.45 (+9.70%) | GTC 8303e452, trail 10%, HWM $238.66, stop $214.794, exp **Dec 23** | 7.8% | ⚠️ STOP EXPIRES DEC 23 — RENEW DEC 10 (CRITICAL) |
+
+### Market Context
+- **WTI:** ~$83.15 (Dec 4 close); Brent ~$91.63; Brent-WTI spread ~$8.48 — oil firm, CVX thesis intact, but approaching $82 gate
+- **S&P 500 futures (premarket Sun Dec 7):** ~7,285–7,305 (approx −1.4% vs SPX last close ~7,406) — risk-off ahead of FOMC
+- **VIX:** 21.67 (up +17.4% on Friday Dec 4 — elevated; fear regime entering FOMC week)
+- **Nasdaq 100 futures:** −2.6% ~26,938 — Nvidia contagion driving tech selloff
+- **FOMC:** Decision Dec 9 at 2:00 PM ET; 97% probability of 25bps hike (3.75-4% → 4.00-4.25%); Chair Warsh presser 2:30 PM ET; blackout in effect through Dec 9
+- **Governor Waller:** Said 50bps hike "probably necessary" — tail risk of hawkish surprise
+- **Dec 10:** November CPI 8:30 AM ET (consensus: headline 3.7% YoY, core +0.2% MoM)
+- **Energy sector:** #1 YTD 2026 at ~+38–42%; Health Care #2 ~+31%; IT #3 ~+21%; Communication Services worst at ~−10%
+- **Nvidia/Tech catalyst:** NVDA fell 8% Friday — board probing CEO Huang on export control; delayed 10-Q filing; material weakness disclosure; Nasdaq futures −2.6%
+
+### Dec 8 Earnings (Before Open)
+| Ticker | Est EPS | Relevance |
+|--------|---------|-----------|
+| AZO (AutoZone) | ~$35.35 | Consumer health signal |
+| ASO (Academy Sports) | ~$1.32 | Consumer discretionary |
+| OLLI (Ollie's Bargain) | ~$0.77 | Consumer discretionary |
+| Core & Main (CNM) | — | Industrial distribution |
+
+None directly relevant to held positions.
+
+### Economic Calendar This Week
+| Date | Event | Notes |
+|------|-------|-------|
+| Dec 8 (Mon) | FOMC meeting begins | Blackout in effect; hold-only |
+| Dec 9 (Tue) | FOMC rate decision 2:00 PM ET | 25bps hike expected; 50bps tail risk (Waller comment) |
+| Dec 9 (Tue) | Warsh press conference 2:30 PM ET | January guidance key; hawkish = sell growth |
+| Dec 10 (Wed) | November CPI 8:30 AM ET | Headline 3.7% YoY est; core +0.2% MoM est |
+| Dec 10 (Wed) | CVX dividend payable | $1.78/share × 80 = $142.40 to cash |
+
+### News on Held Tickers
+- **CVX:** Dec 2 — announced 2027 capex $18.5-$19.5B (+$1B vs 2026), boosting Venezuela/international spending (POSITIVE for thesis). Q3 EPS $5.06/share ($9.9B earnings). Dividend $1.78/share payable Dec 10. WTI Dec 4 close $83.15 — still above $82 gate but gap narrowing. YTD CVX ~+40-47%. HOLD — thesis intact. ⚠️ Monitor WTI $82 gate on Monday open.
+- **HON:** Affirmed FY26 EPS view $10.35-$10.65 (est $10.54), revenue $38.8-$39.8B (est $39.3B) — INLINE, no negative surprise. Q4 2026 results expected Jan 28, 2027. Current $232.50, pulled back from HWM $238.66 (−2.6%) on broad risk-off. Spin-off thesis intact. Stop buffer 7.8% — no tighten yet (need +15% = $243.74). ⚠️ CRITICAL: Stop expires Dec 23 — renew Dec 10.
+
+### Trade Ideas (All Deferred — FOMC Blackout Through Dec 9)
+1. **Post-FOMC Financials (Dec 10+):** If 25bps hike + hawkish January guidance → bank/insurance names benefit (JPM, GS, TRV); sector #2 momentum signal; target 15-20% size each
+2. **Post-FOMC Energy add (Dec 10+):** If WTI stabilizes above $85 post-FOMC + Energy still #1 sector → XOM or second Energy name; would increase deployed capital toward target
+3. **Post-FOMC Industrial (Dec 10+):** Monitor HON for stop renewal then assess second industrial name if market stabilizes; Industrials strong YTD
+
+### Risk Factors
+- **50bps FOMC surprise:** Broad market selloff; both HON and CVX would likely decline; HON stop buffer 7.8% — if HON drops 8%+, stop triggered; CVX buffer 8.5%
+- **Hawkish Warsh guidance (Jan hike signal):** Growth names sell; HON AI automation exposure adds sensitivity
+- **Nvidia contagion spillover:** Tech/AI-adjacent industrials (HON) could see sector rotation headwind; Nasdaq futures −2.6% Sunday
+- **WTI breaks $82:** CVX thesis breaks → cut position regardless of stop (strategy rule)
+- **HON stop expiry Dec 23:** CRITICAL — renew Dec 10 first thing; without renewal, position is unprotected after Dec 23
+- **FOMC 50bps + CPI hot (Dec 10):** Double hawkish shock; most bearish scenario for both positions
+- **Deployment gap:** 37.4% deployed vs 75-85% target — missing ~$36-45K of deployed capital; potential opportunity cost if market rallies post-FOMC
+
+### Decision
+**HOLD — FOMC blackout, no new trades today or Monday Dec 8**
+- FOMC blackout (Dec 2 through decision Dec 9) is an absolute strategy hard rule — no new entries
+- Both positions intact; no −7% cut triggers (CVX −0.86%, HON +9.70%)
+- VIX spike to 21.67 + futures −1.4% signals risk-off — consistent with hold stance
+- **Dec 10 mandatory action items:**
+  1. ⚠️ Renew HON stop (order 8303e452) IMMEDIATELY — extend expiry to Feb-Mar 2027
+  2. Collect CVX dividend ($142.40 → cash)
+  3. Evaluate 2-3 new positions (Financials priority) to reach 75-85% deployment
+  4. Monitor FOMC reaction: if hawkish 50bps → assess CVX/HON stop proximity before entering new positions
+  5. Dec 10 CPI: if hot (>3.9% YoY headline) → defer new entries until market digests
+
+_Sources: Alpaca API live Dec 7 2026; WebSearch Dec 7 2026 (oil/futures/FOMC/earnings/sectors/CVX/HON news)_
