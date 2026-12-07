@@ -7760,3 +7760,15 @@ _Midday Dec 4: No triggers. CVX HOLD (−1.86%, buf 7.3%, ⚠️ monitor WTI $82
 | HON | 79 | $211.95 | $235.28 | −0.86% | +$1,843.07 (+11.01%) | 10% trail GTC (HWM $238.66; stop $214.794; exp **Dec 23** ⚠️ RENEW POST-FOMC) |
 
 **Notes:** Day 156 (Friday) closed down modestly on broad end-of-week softness. HON pulled back −0.86% to $235.28 — unrealized P&L remains strong at +$1,843.07 (+11.01%); trailing stop HWM $238.66 (stop $214.794, buffer 9.5%, exp Dec 23 ⚠️ — must renew immediately after FOMC window closes Dec 10). CVX slipped −0.11% to $212.09, holding modestly underwater at −$272.80 (−1.58%); trailing stop HWM $217.83, stop $196.047 (buffer 8.26%, exp 2027-02-26). Day P&L −$281.63 (−0.30%) driven by both positions giving back modest gains. Phase P&L −$4,943.92 (−4.94%) vs. $100,000 starting equity — recovery stalls slightly on the week's final day. Weekly trade count 1/3; no new trades today or this week. FOMC blackout continues through decision day ~Dec 9–10. ⚠️ Critical action item: renew HON stop (order 8303e452) Dec 10 — expiry Dec 23.
+
+---
+
+### Dec 07 — EOD Snapshot (Day 157, Monday)
+**Portfolio:** $94,825.17 | **Cash:** $59,501.76 (62.7%) | **Day P&L:** −$230.91 (−0.24%) | **Phase P&L:** −$5,174.83 (−5.17%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| CVX | 80 | $215.50 | $213.44 | +0.53% | −$164.80 (−0.96%) | 10% trail GTC (HWM $217.83; stop $196.047; exp 2027-02-26) |
+| HON | 79 | $211.95 | $230.99 | −0.75% | +$1,504.16 (+8.98%) | 10% trail GTC (HWM $238.66; stop $214.794; exp **Dec 23** ⚠️ RENEW POST-FOMC) |
+
+**Notes:** Day 157 opened the week with a mixed Monday session. HON declined −0.75% to $230.99, retreating further from its HWM of $238.66; unrealized P&L now +$1,504.16 (+8.98%); trailing stop at $214.794 (buffer 7.0% — narrowing but stop intact). CVX recovered +0.53% to $213.44, remaining modestly underwater at −$164.80 (−0.96%); trailing stop HWM $217.83, stop $196.047 (buffer 8.0%). Day P&L −$230.91 (−0.24%) driven by HON softening. Phase P&L −$5,174.83 (−5.17%) vs. $100,000 starting equity. Weekly trade count 0/3 — fresh week. FOMC blackout continues through decision day ~Dec 9–10; no new entries. ⚠️ Critical: HON stop (order 8303e452) expires Dec 23 — renew immediately after FOMC window closes (~Dec 10). HON buffer has narrowed to 7.0% — monitor closely.
