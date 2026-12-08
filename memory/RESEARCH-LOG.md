@@ -12975,3 +12975,88 @@ None directly relevant to held positions.
   5. Dec 10 CPI: if hot (>3.9% YoY headline) → defer new entries until market digests
 
 _Sources: Alpaca API live Dec 7 2026; WebSearch Dec 7 2026 (oil/futures/FOMC/earnings/sectors/CVX/HON news)_
+
+---
+
+## 2026-12-08 — Pre-Market Research (Day 158, Tuesday)
+
+### Account Snapshot (Alpaca live, pre-market)
+| Field | Value |
+|-------|-------|
+| Equity | $94,663.92 |
+| Cash | $59,501.76 (62.9%) |
+| Deployed | $35,162.16 (37.1%) |
+| Long market value | $35,162.16 |
+| Day P&L | +$11.21 (premarket) |
+| Phase P&L | −$5,336.08 (−5.34%) vs $100k |
+| Weekly trades | 0/3 |
+| Daytrade count | 0 |
+
+### Open Positions (pre-market)
+| Ticker | Shares | Entry | Current | Unrealized P&L | Trail Stop |
+|--------|--------|-------|---------|----------------|------------|
+| CVX | 80 | $215.50 | $212.16 | −$267.20 (−1.55%) | 10% GTC (HWM $217.83; stop $196.047; exp 2027-02-26) |
+| HON | 79 | $211.95 | $230.245 | +$1,445.31 (+8.63%) | 10% GTC (HWM $238.66; stop $214.794; exp **Dec 23 ⚠️**) |
+
+### Open Orders
+- CVX trailing stop b307f84f: 10% trail, HWM $217.83, stop $196.047, exp 2027-02-26 ✓
+- HON trailing stop 8303e452: 10% trail, HWM $238.66, stop $214.794, exp **2026-12-23 ⚠️ RENEW DEC 10**
+
+### ⚠️ CRITICAL — CVX WTI $82 GATE BREACH
+- WTI Dec 8 premarket: **~$81.15** (−0.54%) — **BELOW $82 GATE**
+- Brent: ~$89.52 (−0.42%)
+- Strategy rule: "If WTI breaks $82 → CVX thesis breaks → cut position regardless of stop"
+- **CVX unrealized: −$267.20 (−1.55%); well above −7% cut, but THESIS BREAK overrides stop rule**
+- **ACTION REQUIRED at market open: Evaluate CVX cut. Wait for open to confirm WTI stays below $82 — if confirmed, cut all 80 shares at market.**
+- Note: FOMC blackout (no new entries) does not prevent closing an existing position on a thesis break.
+
+### Market Context
+- **WTI:** ~$81.15 (⚠️ below $82 CVX gate) | **Brent:** ~$89.52
+- **S&P 500 futures:** ~7,274 (−0.42%); risk-off ahead of FOMC
+- **VIX:** ~22.65–22.71 (elevated, fear regime active)
+- **FOMC:** Decision **tomorrow Dec 9**, 2:00 PM ET — 25bps hike expected (4.00–4.25%); blackout today; **no new entries**
+- **Nov CPI:** Dec 10, 8:30 AM ET (consensus: headline 3.7% YoY, core +0.2% MoM)
+- **Broadcom AVGO earnings:** Dec 9 after close — AI chip signal for tech/semiconductor sentiment
+- **FOMC summary of economic projections (dot plot):** Released Dec 9 — January guidance key
+
+### Earnings Today (Dec 8, before open)
+- No major earnings with direct relevance to held positions; AZO/ASO/OLLI carry-over from last week if reporting today
+
+### Sector Momentum (YTD through early Dec 2026)
+- **Energy:** ~+20–30%+ YTD (still #1 sector) — but WTI pressure a headwind
+- **Financials:** flat to slightly negative YTD (Fidelity H1: +0.64%; later data suggests negative); underperforming
+- **Industrials:** solid mid-teen gains; HON thesis intact
+- **IT/Tech:** under pressure from NVDA contagion and AI growth concerns
+
+### News on Held Tickers
+- **CVX:** No fresh catalyst Dec 8; oil continues softening on supply fears — WTI $81.15 breaks thesis gate. No company-specific negative event. The fundamental thesis (capex growth, Venezuela expansion, OPEC+ steady) is intact, but WTI gate is a strategy hard rule.
+- **HON:** No negative news Dec 8. Automation/spin-off thesis intact. HWM $238.66 (current $230.245 = 3.5% below HWM). Stop buffer = ($230.245 − $214.794) / $230.245 = **6.7%**. Approaching territory where buffer could tighten to trigger zone on a bad day. HOLD — thesis intact.
+
+### Trade Ideas
+1. **Post-FOMC Financials (Dec 10+):** If 25bps hike + non-hawkish guidance → bank/insurance names (JPM, GS, TRV); need to confirm sector ranking improves from current negative YTD
+2. **Post-FOMC Energy replacement (Dec 10+):** If CVX cut today, evaluate XOM re-entry only if WTI rebounds convincingly above $83 AND FOMC is non-hawkish
+3. **Broadcom AVGO follow-on (Dec 10+):** If AVGO beats Dec 9 → watch AVGO/NVDA for AI semiconductor rebound signal; Industrials benefiting from AI tailwind could lift HON
+
+### Risk Factors
+1. **CVX WTI gate broken ($81.15 < $82):** Thesis-break rule requires cut at market open — highest priority action Dec 8
+2. **FOMC 50bps surprise (Dec 9):** Broad selloff; HON stop buffer 6.7% — a 7%+ drop would hit stop
+3. **Hawkish dot plot (Jan hike signal):** Growth sell-off; HON AI-automation exposure adds sensitivity
+4. **Broadcom earnings miss (Dec 9 AH):** Tech contagion; NVDA already weak; could drag HON
+5. **HON stop expiry Dec 23:** ⚠️ Must renew Dec 10 immediately after FOMC window closes
+6. **HON HWM buffer narrowing (6.7%):** Any day with −7% move hits stop — on FOMC day this is live risk
+7. **CPI surprise Dec 10 (>3.9% headline):** Defer all new entries; inflation re-acceleration would trigger hawkish shock
+
+### Decision
+**⚠️ ALERT: Potential CVX cut at market open (WTI $81.15 < $82 gate)**
+- **CVX:** Thesis-break ALERT — WTI below $82 gate. At market open (9:30 AM ET), confirm WTI level. If still below $82, **cut all 80 CVX shares at market**. Proceeds ~$16,972 → cash. No stop interaction needed (preemptive cut on thesis break).
+- **HON:** HOLD — thesis fully intact; stop buffer 6.7%; no negative catalyst; monitor FOMC day Dec 9 closely.
+- **New trades:** HOLD — FOMC blackout Dec 2 through Dec 9; earliest new entry = Dec 10 session.
+
+**Dec 8 Action Items:**
+1. ⚠️ **AT MARKET OPEN:** Confirm WTI; if <$82, cut CVX (80 shares, market order)
+2. **Dec 10:** Renew HON stop (8303e452) — expires Dec 23
+3. **Dec 10:** Evaluate 2-3 new positions (Financials/Energy) for 75-85% deployment target
+4. **Dec 9 (after FOMC):** Assess guidance hawkishness before any new entries
+5. **Dec 10 AM:** Monitor November CPI release before entering new positions
+
+_Sources: Alpaca API live Dec 8 2026 premarket; WebSearch Dec 8 2026 (WTI/Brent/SPX futures/FOMC/earnings/sectors/CVX/HON news)_
