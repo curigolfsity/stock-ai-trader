@@ -13060,3 +13060,9 @@ _Sources: Alpaca API live Dec 7 2026; WebSearch Dec 7 2026 (oil/futures/FOMC/ear
 5. **Dec 10 AM:** Monitor November CPI release before entering new positions
 
 _Sources: Alpaca API live Dec 8 2026 premarket; WebSearch Dec 8 2026 (WTI/Brent/SPX futures/FOMC/earnings/sectors/CVX/HON news)_
+
+### Midday Addendum — 2026-12-08 (11:16 AM ET)
+- **CVX CUT EXECUTED:** WTI $81.15 pre-market confirmed below $82 gate; no intraday recovery observed; CVX closed 80 shares @ $211.89, realized P&L −$288.80 (−1.675%). Thesis-break rule applied.
+- **HON HOLD:** No intraday negative catalyst; thesis intact; trail stop monitoring. Buffer 6.22% — FOMC tomorrow Dec 9 is live risk.
+- **FOMC blackout** continues through Dec 9 decision — no new entries.
+- **Post-FOMC Dec 10 priorities:** (1) Renew HON stop 8303e452 immediately; (2) Deploy 2-3 new positions to reach 75-85% target; (3) Monitor Nov CPI (8:30 AM Dec 10) before entering.

@@ -7772,3 +7772,47 @@ _Midday Dec 4: No triggers. CVX HOLD (−1.86%, buf 7.3%, ⚠️ monitor WTI $82
 | HON | 79 | $211.95 | $230.99 | −0.75% | +$1,504.16 (+8.98%) | 10% trail GTC (HWM $238.66; stop $214.794; exp **Dec 23** ⚠️ RENEW POST-FOMC) |
 
 **Notes:** Day 157 opened the week with a mixed Monday session. HON declined −0.75% to $230.99, retreating further from its HWM of $238.66; unrealized P&L now +$1,504.16 (+8.98%); trailing stop at $214.794 (buffer 7.0% — narrowing but stop intact). CVX recovered +0.53% to $213.44, remaining modestly underwater at −$164.80 (−0.96%); trailing stop HWM $217.83, stop $196.047 (buffer 8.0%). Day P&L −$230.91 (−0.24%) driven by HON softening. Phase P&L −$5,174.83 (−5.17%) vs. $100,000 starting equity. Weekly trade count 0/3 — fresh week. FOMC blackout continues through decision day ~Dec 9–10; no new entries. ⚠️ Critical: HON stop (order 8303e452) expires Dec 23 — renew immediately after FOMC window closes (~Dec 10). HON buffer has narrowed to 7.0% — monitor closely.
+
+---
+
+### Midday Scan — 2026-12-08 (Day 158, Tuesday)
+
+**Account (midday ~11:16 AM ET):** Equity $94,546.53 | Cash $76,452.96 (80.9%) | Deployed $18,093.57 (19.1%) | Day P&L −$106.18 (−0.11%) | Weekly trades: 0/3 | Daytrade count: 0 | Phase P&L −$5,453.47 (−5.45%)
+
+#### STEP 3 — Cut at −7%
+- CVX unrealized_plpc −1.652%: NOT triggered (cut below on thesis-break rule)
+- HON unrealized_plpc +7.97%: NOT triggered ✓
+
+#### STEP 4 — Stop Tighten
+- HON +7.97%: below +15% threshold ($243.74) — no tightening ✓
+- CVX: position closed (see STEP 5)
+
+#### STEP 5 — Thesis Check
+- **CVX: THESIS BROKEN — CUT EXECUTED**
+  - WTI confirmed $81.15 pre-market today (Dec 8), sustained below $82 gate through midday
+  - Strategy rule: "If WTI breaks $82 → CVX thesis breaks → cut position regardless of stop"
+  - Action: Cancelled trailing stop (b307f84f-99fd-4d9d-a6a2-4f20e86cb2da), closed 80 shares at market
+  - Fill: 80 shares @ $211.89 | Proceeds $16,951.20 | Realized P&L −$288.80 (−1.675%)
+  - Exit rationale: thesis-break per strategy rule — not −7% cut, NOT a PDT day trade
+- **HON: INTACT**
+  - Current ~$229.03; unrealized +7.97% (+$1,345)
+  - Trail stop HWM $238.66, stop $214.794, buffer 6.22% (narrowing — monitor)
+  - FOMC decision tomorrow Dec 9 — HON AI-automation exposure; risk of hawkish shock
+  - ⚠️ Stop expires Dec 23 — RENEW DEC 10 (critical)
+
+#### STEP 6 — Research Note
+- CVX cut on WTI < $82 gate breach; WTI $81.15 pre-market, no recovery observed intraday
+- HON buffer narrows to 6.22% — if FOMC delivers 50bps surprise tomorrow, HON near trigger zone
+- FOMC blackout (Dec 2–Dec 9) in effect — no new entries today
+- Deployment drops to 19.1% after CVX cut — well below 75-85% target; must deploy post-FOMC Dec 10
+
+#### Actions Taken
+- **CVX CLOSED**: 80 shares @ $211.89 — thesis break (WTI < $82). Realized P&L −$288.80 (−1.675%)
+- CVX trailing stop (b307f84f) cancelled prior to close
+
+#### Open Positions (updated)
+| Date | Ticker | Side | Shares | Avg Entry | Status | Trail Stop | Thesis | Target | R:R |
+|------|--------|------|--------|-----------|--------|------------|--------|--------|-----|
+| 2026-09-24 | HON | LONG | 79 | $211.95 | FILLED | 10% GTC (order 8303e452; HWM $238.66; stop $214.794; exp **Dec 23** ⚠️) | Industrial automation post-spinoff; Q3 beat ($2.27 EPS +34% YoY, guide raised $8.40–$8.45); analyst avg target $254 | ~$254 (+20%) | 2:1 |
+
+_Midday Dec 8: CVX CUT (thesis break WTI<$82, realized −1.68%). HON HOLD (+7.97%, buf 6.22%, ⚠️ FOMC tomorrow, renew stop Dec 10). Equity $94,547. Deployed 19.1% — well below target; deploy post-FOMC Dec 10._
