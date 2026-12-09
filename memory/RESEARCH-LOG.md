@@ -13066,3 +13066,61 @@ _Sources: Alpaca API live Dec 8 2026 premarket; WebSearch Dec 8 2026 (WTI/Brent/
 - **HON HOLD:** No intraday negative catalyst; thesis intact; trail stop monitoring. Buffer 6.22% — FOMC tomorrow Dec 9 is live risk.
 - **FOMC blackout** continues through Dec 9 decision — no new entries.
 - **Post-FOMC Dec 10 priorities:** (1) Renew HON stop 8303e452 immediately; (2) Deploy 2-3 new positions to reach 75-85% target; (3) Monitor Nov CPI (8:30 AM Dec 10) before entering.
+
+---
+
+## Pre-Market Research — 2026-12-09 (Day 159, Wednesday — FOMC Decision Day)
+
+### Account Snapshot
+- **Equity:** $94,788.50 | **Cash:** $76,452.60 (80.7%) | **Deployed:** $18,335.90 (19.3%)
+- **Day P&L (prev close):** +$31.60 (+0.03%) | **Phase P&L:** −$5,211.50 (−5.21%)
+- **Weekly trades:** 1/3 | **Daytrade count:** 0
+
+| Ticker | Shares | Entry | Mkt Price | Unrealized P&L | Stop |
+|--------|--------|-------|-----------|----------------|------|
+| HON | 79 | $211.95 | $232.10 | +$1,591.85 (+9.51%) | 10% trail GTC (HWM $238.66; stop $214.794; buf 7.47%; exp **Dec 23** ⚠️) |
+
+### Market Context
+- **WTI:** ~$81.65–$82.00 (borderline; supply surplus weighing; 2.23M bbl inventory build week of Dec 4) | **Brent:** ~$90.50
+- **S&P 500:** Prior close +0.48% at 7,257.08 (Nasdaq-100 +0.90%); premarket cautious ahead of FOMC
+- **VIX:** ~18 (down from ~36 high on Nov 20; fear normalizing into FOMC clarity)
+- **10-yr yield:** ~5.01–5.02% (above 4.5% gate — high-multiple growth hold-only mode in effect)
+- **FOMC:** Decision today Dec 9 at 2:00 PM ET — market pricing 25bps hike (rate → 4.25–4.50%); dot plot/2027 guidance key; Chair Warsh press conference ~2:30 PM ET
+- **CPI (Nov):** Tomorrow Dec 10, 8:30 AM ET — consensus ~3.7% headline, +0.2% MoM core
+- **Earnings today:** AVGO (after close, EPS est. $3.89) · ADBE (after close, first call under new CEO) · CHWY (before open, EPS ~$0.19)
+- **Other:** Lululemon cut FY outlook (consumer discretionary weakness); Nvidia regulatory scrutiny / delayed 10-Q filing
+
+### Sector Momentum (YTD through Dec 1, 2026)
+- **Energy:** Oil & Gas Refining still top subsector YTD; overall Energy pressured by WTI drift
+- **Industrials:** Mid-teen gains YTD; HON well-positioned
+- **IT/Tech:** Underperforming; NVDA contagion, regulatory overhang
+- **Financials:** Flat to mildly negative YTD; rate clarity from today's FOMC could lift
+
+### News on Held Tickers
+- **HON ($232.10):** No negative Dec 9 catalyst found. FY26 EPS guidance affirmed ~$10.35–$10.65 (exp $10.54), revenue $38.8–$39.8B (exp $39.3B). Q4 earnings Jan 28, 2027. Aerospace spin-off on track. 10-yr at 5.01%; HON P/E ~22x (well below >40 hold-only gate — not restricted). Thesis intact; buffer 7.47% — FOMC 50bps shock is live risk.
+
+### Trade Ideas (Post-FOMC, Dec 10 deployment — need 2-3 positions to reach 75-85% target)
+1. **AVGO** — If tonight's earnings beat on AI chip demand → entry Dec 10; catalyst = AI data-center revenue beat; sector = Semiconductors/Tech (10-yr yield >4.5% rules out P/E >40 names — verify AVGO P/E <40 at entry); stop 10% below entry, target +20%; R:R 2:1
+2. **XOM** — If WTI holds convincingly above $82 post-FOMC (2 sessions needed) + non-hawkish dot plot → energy re-entry; more diversified than CVX (1 energy failure so far, sector not blocked); catalyst = supply normalization, OPEC discipline; stop 10% below entry
+3. **JPM or GS** — If FOMC 25bps + benign dot plot → financials benefit from NIM expansion; sector YTD negative but catalyst is rate clarity; catalyst = rate hike clarity + no January surprise; stop 10% below entry
+
+### Risk Factors
+1. **FOMC 50bps hike (hawkish shock):** Broad selloff; HON stop buffer 7.47% — could trigger; defer all new entries
+2. **CPI >3.9% Dec 10:** Inflation re-acceleration → defer new entries if headline surprises to upside
+3. **AVGO earnings miss:** Tech contagion → NVDA/semiconductor sentiment deteriorates further; skip AVGO idea
+4. **WTI fails to hold $82:** No energy re-entry; CVX gate rule applies to XOM by extension
+5. **HON stop expiry Dec 23:** ⚠️ CRITICAL — must renew order 8303e452 Dec 10 morning (FOMC blackout ends post-decision today)
+6. **HON HWM buffer 7.47%:** Still above 5% tighten gate but narrowing; watch closely on FOMC day
+
+### Decision
+**HOLD — FOMC blackout in effect through today's 2 PM ET decision. No new entries today.**
+- HON: HOLD. Thesis intact. Monitor FOMC for hawkish shock risk.
+- Post-FOMC Dec 10 priorities:
+  1. ⚠️ RENEW HON stop (order 8303e452) immediately — expires Dec 23
+  2. Monitor Nov CPI (8:30 AM Dec 10) before entering — defer if >3.9% headline
+  3. AVGO: buy if tonight's earnings beat on AI demand, P/E <40 confirmed
+  4. XOM: buy if WTI holds >$82 for Dec 9 + Dec 10 sessions
+  5. Financials (JPM/GS): evaluate post-FOMC dot plot for benign guidance
+  6. Target: deploy 2-3 positions, reaching 75-85% (need ~$55K–$65K deployed)
+
+_Sources: Alpaca API live Dec 9 2026; WebSearch Dec 9 2026 (WTI/Brent/SPX/FOMC/AVGO/HON/sectors/CPI calendar)_
