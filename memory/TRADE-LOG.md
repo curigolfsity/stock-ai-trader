@@ -7828,3 +7828,46 @@ _Midday Dec 8: CVX CUT (thesis break WTI<$82, realized −1.68%). HON HOLD (+7.9
 | CVX | 80 | $215.50 | $211.89 (exit) | — | −$288.80 (CLOSED — thesis break WTI<$82) | — |
 
 **Notes:** Day 158 (Tuesday) saw CVX cut at midday on a confirmed thesis break — WTI sustained below the $82 gate at $81.15, triggering the strategy rule "if WTI breaks $82 → CVX thesis breaks → cut position regardless of stop." Exit: 80 shares @ $211.89, proceeds $16,951.20, realized P&L −$288.80 (−1.675%). HON drifted lower −0.19% to $229.82, unrealized P&L +$1,411.73 (+8.43%); trailing stop HWM $238.66, stop $214.794, buffer 6.65%. FOMC decision day is tomorrow (Dec 9); HON is exposed to hawkish shock — buffer at 6.65% is thin. Deployment drops to 19.2% — well below 75–85% target; must deploy 2–4 new positions post-FOMC Dec 10. Weekly trades: 1/3. ⚠️ CRITICAL: Renew HON trailing stop (order 8303e452) Dec 10 — expires Dec 23. ⚠️ Research and deploy 2–4 names post-FOMC Dec 10 to restore 75–85% deployment.
+
+### Midday Scan — 2026-12-09 (Day 159, Wednesday — FOMC Decision Day)
+
+**Account (midday):** Equity ~$95,120 est | Cash $76,452.96 (80.3%) | Deployed $18,506.54 (19.4%) | Phase P&L est −$4,879 | Weekly trades: 1/3 | Daytrade count: 0
+
+#### STEP 3 — Cut at −7%
+- HON unrealized_plpc +10.53%: NOT triggered ✓
+
+#### STEP 4 — Stop Tighten
+- HON +10.53% at $234.26 — below +15% threshold ($243.74 from entry $211.95): no tightening ✓
+- Trailing stop HWM $238.66; stop $214.794; buffer 8.31%; auto-tracking active ✓
+- Note: Current price $234.26 < HWM $238.66 — stop will not auto-advance until new HWM set
+
+#### STEP 5 — Thesis Check
+- **HON: INTACT** — $234.26, +10.53% unrealized (+$1,762.49); up +1.11% intraday
+  - No negative Dec 9 news found; post-spinoff industrial automation thesis valid
+  - Q2 FY26 earnings: profit surged, FY26 earnings view raised (Jul 23 confirmation)
+  - Aerospace spinoff completed June 29, 2026 — HON now Honeywell Technologies, ticker unchanged
+  - HOLD through FOMC decision (2PM ET today)
+
+#### STEP 6 — Research
+- FOMC decision at 2:00 PM ET today Dec 9 — 25bps hike expected (4.00%→4.25%); market calm pre-decision; HON up +1.11% suggests no panic
+- WebSearch: No HON-specific negative catalyst; Oct 28 Fed held at 3.75–4.00%; >70% market pricing for Dec hike
+- HON stop buffer 8.31% — healthy; not at risk unless hawkish 50bps shock
+- AVGO earnings after close tonight — AI chip signal for tomorrow's decisions
+
+#### Actions Taken
+- None. No −7% cut triggers. No stop tightening needed. FOMC blackout prohibits new entries.
+
+#### Open Positions (updated)
+| Date | Ticker | Side | Shares | Avg Entry | Status | Trail Stop | Thesis | Target | R:R |
+|------|--------|------|--------|-----------|--------|------------|--------|--------|-----|
+| 2026-09-24 | HON | LONG | 79 | $211.95 | FILLED | 10% GTC (order 8303e452; HWM $238.66; stop $214.794; exp **Dec 23** ⚠️) | Industrial automation post-spinoff; Q2 FY26 profit surged, FY26 view raised; analyst avg target $254 | ~$254 (+20%) | 2:1 |
+
+**⚠️ CRITICAL DEC 10 ACTIONS:**
+1. Renew HON stop (order 8303e452) — expires Dec 23
+2. Monitor Nov CPI (8:30 AM Dec 10) — defer new entries if >3.9%
+3. AVGO: entry if earnings beat tonight + P/E <40 confirmed
+4. XOM: entry if WTI holds >$82 Dec 9 + Dec 10 sessions
+5. JPM/GS: evaluate post-FOMC dot plot for benign guidance
+6. Target: 2-3 new positions → reach 75-85% deployed (need ~$55K–$65K more)
+
+_Midday Dec 9: No triggers. HON HOLD (+10.53%, buf 8.31%). FOMC decision 2PM ET. Blackout ends post-decision. Deploy Dec 10._
