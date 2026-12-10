@@ -13134,3 +13134,79 @@ _Sources: Alpaca API live Dec 9 2026; WebSearch Dec 9 2026 (WTI/Brent/SPX/FOMC/A
 - **No new entries:** FOMC blackout in effect through today's decision; earliest new entry = Dec 10 session
 
 _Sources: Alpaca API live Dec 9 2026; WebSearch Dec 9 2026_
+
+---
+
+## 2026-12-10 — Pre-Market Research (Day 160, Thursday)
+
+### Account Snapshot
+- **Equity:** $95,083.17 | **Cash:** $76,452.60 (80.4%) | **Deployed:** $18,630.57 (19.6%)
+- **Phase P&L:** −$4,916.83 (−5.17%) | **Weekly trades:** 1/3 | **Daytrade count:** 0
+- **HON:** 79 shares @ $211.95 avg | Current $235.83 | Unrealized +$1,886.52 (+11.27%)
+  - Trailing stop: order 8303e452, HWM $238.66, stop $214.794, 10% trail, exp Dec 23 ⚠️ ACTIVE
+  - Buffer: 8.92% — healthy
+
+### Market Context
+- **WTI:** ~$82.02 (Benzinga premarket Dec 10) | **Brent:** ~$89.88 — WTI exactly at the $82 gate
+- **S&P 500 (Dec 9 close):** ~7,227–7,270 (conflicting sources) | Futures premarket: data unavailable, Dec 10 session data not found
+- **VIX:** ~18.36–18.46 (Dec 3–4 last confirmed); likely 16–18 range Dec 10 post-FOMC relief; below 50-day avg
+- **10-yr yield:** ~4.83% (2-yr rose to 4.8342% post-FOMC; 10-yr flat/slightly lower — curve flattening); confirmed >4.5% gate in effect
+- **FOMC (Dec 9 decision):** 25bps hike (unanimous 12-0); rate → 4.00%–4.25%. Dot plot hawkish: 2027 median 4.6% (+50bps from current midpoint) = 2 more hikes projected. Warsh press conference softened tone; S&P recovered to flat/+0.3% at close after initial −1% reaction.
+- **CPI Nov (Dec 10, 8:30 AM ET):** Consensus — headline −0.1% MoM (~3.7% YoY); core +0.2–0.3% MoM (~2.9% YoY). Actual result NOT YET AVAILABLE at time of research. Gate: defer new entries if headline >3.9%.
+- **AVGO Q4 FY2026 earnings (Dec 9 after close):**
+  - Revenue: $35.44B vs $34.88B est (+97% YoY) ✓ BEAT
+  - Adj EPS: $3.91 vs $3.81 est ✓ BEAT
+  - AI chip revenue: $22.3B, +245% YoY
+  - FY27 AI revenue guidance raised: $125B (from $115B)
+  - Q1 FY27 guidance: $38.7B
+  - After-hours: +4% (~$329 implied open)
+  - **P/E issue:** Dec 9 close P/E ~40.39 (trailing). Post-4% gap, trailing P/E ~42. **BLOCKED by yield gate** (10-yr >4.5% → hold-only for P/E >40 names).
+
+### Sector Momentum (YTD through Dec 1, 2026)
+- **#1 Energy (Oil & Gas Refining):** +118.4% YTD — WTI at $82.02 borderline
+- **Industrials:** Mid-teen gains YTD — HON well-positioned (+11.27%)
+- **Consumer Electronics:** +46–60% YTD (AVGO adjacent)
+- **Financials:** Mixed/flat YTD — hawkish dot plot headwind for 2027
+- **Tech/IT:** Underperforming — NVDA regulatory overhang; AVGO earnings positive catalyst for semis
+
+### News on Held Tickers
+- **HON ($235.83):** No negative Dec 9–10 news found. FY26 guidance affirmed ($10.35–$10.65 EPS, $38.8–$39.8B rev). Q4 earnings Jan 28, 2027. P/E ~22x — well below >40 gate. Thesis INTACT.
+  - ⚠️ CRITICAL: Renew trailing stop (order 8303e452) before Dec 23 expiry — do this TODAY
+
+### Trade Ideas
+1. **AVGO** — Q4 BEAT on AI demand (+245% AI rev YoY), guidance raised. STRONG catalyst. BUT:
+   - **BLOCKED**: Trailing P/E ~42 at gap-up price + 10-yr yield >4.5% = hold-only mode for P/E >40 names.
+   - Rule: "defer new growth entries until yield breaks below 4.5% for 2+ consecutive sessions"
+   - Action: PASS. Watch for yield break below 4.5% — revisit if confirmed.
+2. **XOM** — WTI at $82.02 today (first session at/above $82 since CVX cut). Strategy requires WTI >$82 for 2 consecutive sessions before energy re-entry. Session 1 of 2 today.
+   - If WTI holds above $82 today (Dec 10): eligible entry Dec 11
+   - Catalyst: supply normalization, OPEC discipline, energy YTD #1 sector
+   - Risk: CVX was cut on WTI failure — same gate applies; borderline reading warrants patience
+   - Action: HOLD. Monitor WTI EOD. Entry eligible Dec 11 if gate confirmed.
+3. **JPM / GS (Financials)** — PASS. Dot plot signals 2 more hikes in 2027; September rate hike already failed to lift bank stocks (247wallst). Hawkish forward guidance = NIM uncertainty, not near-term catalyst. Revisit if dot plot revised.
+
+### Risk Factors
+1. **CPI >3.9% (Dec 10, 8:30 AM ET):** Inflation re-acceleration → defer ALL new entries today
+2. **WTI breaks back below $82:** No energy re-entry; XOM gate resets
+3. **10-yr yield stays >4.5%:** Blocks AVGO and all P/E >40 names; focus shifts to low-multiple industrials/energy
+4. **HON stop expiry Dec 23:** ⚠️ Must renew order 8303e452 today (action item, not a trade)
+5. **HON buffer narrows:** At 8.92%; not at tighten gate (+15% = $243.74). Watch for new HWM.
+6. **FOMC hawkish shock repricing:** 2027 dot plot signals 2 more hikes — risk-off sentiment could persist; growth rotation into defensives
+
+### Decision
+**HOLD** — Pending CPI data (8:30 AM ET Dec 10).
+- HON: HOLD. Thesis intact. Buffer 8.92%.
+- AVGO: PASS — P/E >40 at gap-up price + 10-yr >4.5% gate blocks entry.
+- XOM: HOLD on entry — session 1 of 2 at WTI >$82. Eligible Dec 11 if gate confirmed.
+- JPM/GS: PASS — hawkish dot plot headwind.
+- **Post-CPI reassessment:** If headline ≤3.7%, XOM entry eligible Dec 11 contingent on WTI EOD today.
+- **Deployment:** 19.6% — far below 75–85% target. Priority: XOM (Dec 11 earliest, conditional).
+- **Weekly trades remaining:** 2/3.
+
+#### Critical Actions Today (Midday/EOD workflow)
+1. ⚠️ **Renew HON stop** (order 8303e452) — expires Dec 23; cancel and re-submit fresh GTC trailing stop
+2. **Monitor CPI 8:30 AM** — gate for all new entries
+3. **Monitor WTI EOD** — confirm >$82 to unlock XOM entry Dec 11
+4. **HON: check stop tighten** — +15% trigger at $243.74; current $235.83 is below threshold
+
+_Sources: Alpaca API live Dec 10 2026; WebSearch Dec 9–10 2026 (FOMC/AVGO/WTI/CPI forecasts/sectors)_
