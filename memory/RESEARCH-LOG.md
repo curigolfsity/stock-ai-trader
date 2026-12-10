@@ -13209,4 +13209,15 @@ _Sources: Alpaca API live Dec 9 2026; WebSearch Dec 9 2026_
 3. **Monitor WTI EOD** — confirm >$82 to unlock XOM entry Dec 11
 4. **HON: check stop tighten** — +15% trigger at $243.74; current $235.83 is below threshold
 
+### Midday Addendum — 2026-12-10 (midday)
+- **HON:** $230.625, −2.21% intraday from $235.83 close; unrealized +8.81% — no thesis break; macro/CPI-driven dip; HOLD
+- **Stop renewal:** Deferred — renewing now would reset HWM to $230.625 → stop $207.56, below current $214.794 (violates "never move stop down"). Existing order valid until Dec 23. Renewal planned Dec 22 or when HON hits new HWM above $238.66.
+- **CPI Nov 2026:** Actual result not confirmed via web search (data not indexed yet); HON intraday weakness may reflect mild CPI surprise but no major risk-off signal
+- **AVGO:** Still BLOCKED — P/E ~42 post-gap + 10-yr yield >4.5% gate
+- **XOM:** Session 1/2 at WTI >$82 gate; eligible entry Dec 11 pending WTI EOD confirmation today
+- **JPM/GS:** PASS — hawkish dot plot from Dec 9 FOMC
+- **No new entries today** — deployment at 19.2%; next opportunity: XOM Dec 11 if WTI confirmed
+
+_Sources: Alpaca API live Dec 10 2026; WebSearch Dec 10 2026 (CPI/WTI data unavailable at time of scan)_
+
 _Sources: Alpaca API live Dec 10 2026; WebSearch Dec 9–10 2026 (FOMC/AVGO/WTI/CPI forecasts/sectors)_
