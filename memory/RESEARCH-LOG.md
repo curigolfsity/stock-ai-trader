@@ -13221,3 +13221,62 @@ _Sources: Alpaca API live Dec 9 2026; WebSearch Dec 9 2026_
 _Sources: Alpaca API live Dec 10 2026; WebSearch Dec 10 2026 (CPI/WTI data unavailable at time of scan)_
 
 _Sources: Alpaca API live Dec 10 2026; WebSearch Dec 9–10 2026 (FOMC/AVGO/WTI/CPI forecasts/sectors)_
+
+---
+
+## Pre-Market Research — 2026-12-11 (Day 161, Friday)
+
+### Account Snapshot
+- **Equity:** $94,398.24 | **Cash:** $76,452.60 (80.9%) | **Deployed:** $17,945.64 (19.0%)
+- **Phase P&L:** −$5,601.76 (−5.60%) | **Weekly trades:** 1/3 | **Daytrade count:** 0
+
+| Ticker | Shares | Entry | Last Price | Unrealized P&L | Stop |
+|--------|--------|-------|-----------|----------------|------|
+| HON | 79 | $211.95 | $227.16 | +$1,201.59 (+7.18%) | 10% trail GTC (HWM $238.66; stop $214.794; buf 5.44%; exp **Dec 23** ⚠️ RENEW DEC 22) |
+
+### Market Context
+- **WTI:** ~$80.25 (early Dec 11, −0.85%) — BELOW $82 gate; down from ~$81.91 Dec 10 close
+- **Brent:** ~$89–90 est
+- **SPX futures:** ~7,227 area (Dec 10 close); Dec 11 premarket not confirmed; macro headwinds
+- **VIX:** ~15–18 (Dec 3 close ~18; live estimate ~15.44 — moderate, not extreme fear)
+- **10yr yield:** 5.01% (Dec 8) — well above 4.5% gate; blocks all P/E >40 growth names
+- **CPI Nov (released Dec 10):** Headline 3.7% YoY, Core 2.9% YoY — **FAVORABLE**, below 3.9% gate ✓
+- **Jobs (Dec 4):** Nov payrolls −6K (miss vs +90K consensus), unemployment 4.0% — **WEAK**
+- **FOMC (Dec 9):** +25bp hike; hawkish dot plot signals 2 more hikes in 2027
+- **Upcoming:** PPI Dec 15, Retail Sales Dec 16, PCE + Q3 GDP Dec 23
+
+### Sector Momentum (YTD)
+- #1 Energy: WTI sliding, entry gate closed today
+- #2 Industrials: HON +7.18%; solid mid-teens sector gains
+- Tech/Semis: Underperforming — 10yr yield + AI-spend questions
+
+### News on Held Tickers
+- **HON:** No December 2026 negative catalysts found. Spinoff complete (Aerospace spun Jun 29, 2026). Remaining entity = Honeywell Technologies (industrial/building automation), HON ticker unchanged. FY26 EPS view raised post-Q2. Q4 earnings: Jan 28, 2027. P/E ~22x (not affected by yield gate). **Thesis INTACT.**
+
+### Trade Ideas
+1. **XOM** — BLOCKED: WTI dropped to ~$80.25 today (below $82 gate); gate resets to 0/2. Need 2 consecutive sessions at WTI >$82 to re-qualify. Supply surplus concerns + EIA crude build (+2.36M bbl) pressure prices. Watch for WTI recovery.
+2. **AVGO** — BLOCKED: 10yr yield at 5.01% > 4.5% gate + P/E ~42. No entry until yield breaks below 4.5% for 2+ consecutive sessions.
+3. **Low-multiple industrial / energy** — No fresh catalyst today. Wait for PPI (Dec 15) + WTI recovery signal before scouting new names.
+
+### Risk Factors
+1. 10yr yield 5.01% → all P/E >40 growth blocked; broad valuation pressure
+2. WTI below $82 → energy entry gates closed; XOM gate resets
+3. Nov payrolls −6K → recession risk; potential demand destruction in energy
+4. HON stop buffer 5.44% (narrowing; below 7% tighten threshold); expiry Dec 23
+5. PPI Dec 15 + Retail Sales Dec 16 → near-term volatility events
+6. Deployment 19.0% — severely underdeployed, but no valid entry gates today
+
+### Decision: **HOLD**
+- **HON:** HOLD — +7.18%, thesis intact, stop buffer 5.44% (above 3% overnight floor). Renew stop Dec 22.
+- **XOM:** PASS — WTI gate reset ($80.25 < $82). Monitor daily.
+- **AVGO:** PASS — 10yr yield gate + P/E gate both blocking.
+- **All others:** No catalyst + macro headwinds.
+- **Patience > activity. All entry gates closed today.**
+
+### Critical Actions
+1. ⚠️ **Renew HON stop by Dec 22** — do NOT renew early (would lower stop below $214.794; must wait for new HWM or deadline)
+2. **Monitor WTI daily** — XOM entry gate requires 2 consecutive sessions >$82
+3. **Monitor 10yr yield** — AVGO unlock needs yield < 4.5% for 2+ consecutive sessions
+4. **Watch PPI Dec 15, Retail Sales Dec 16** — no new entries in FOMC/data-event windows
+
+_Sources: Alpaca API live Dec 11 2026; WebSearch Dec 10–11 2026 (WTI fxstreet, CPI kiplinger/helious, 10yr insiderfinance, FOMC/sectors)_
