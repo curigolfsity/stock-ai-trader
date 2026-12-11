@@ -13280,3 +13280,12 @@ _Sources: Alpaca API live Dec 10 2026; WebSearch Dec 9–10 2026 (FOMC/AVGO/WTI/
 4. **Watch PPI Dec 15, Retail Sales Dec 16** — no new entries in FOMC/data-event windows
 
 _Sources: Alpaca API live Dec 11 2026; WebSearch Dec 10–11 2026 (WTI fxstreet, CPI kiplinger/helious, 10yr insiderfinance, FOMC/sectors)_
+
+### Midday Addendum — 2026-12-11 (midday)
+- **HON:** $230.86, +1.63% intraday from $227.16; unrealized +8.92% — no thesis break; HOLD
+- **Stop:** HWM $238.66, stop $214.794, buffer 6.96% — healthy; below HWM so stop locked; renewal deferred to Dec 22
+- **WTI:** ~$80.25 — below $82 gate; XOM entry blocked; gate reset
+- **10yr yield:** ~5.01% — above 4.5% gate; AVGO and all P/E >40 names blocked
+- **No new entries today** — all gates closed; deployment 19.3%
+
+_Sources: Alpaca API live Dec 11 2026; WebSearch Dec 11 2026_
