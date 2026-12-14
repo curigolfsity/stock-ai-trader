@@ -13289,3 +13289,69 @@ _Sources: Alpaca API live Dec 11 2026; WebSearch Dec 10–11 2026 (WTI fxstreet,
 - **No new entries today** — all gates closed; deployment 19.3%
 
 _Sources: Alpaca API live Dec 11 2026; WebSearch Dec 11 2026_
+
+---
+
+### Pre-Market Research — 2026-12-14 (Day 162, Monday)
+
+#### Account Snapshot
+- **Equity:** $94,445.64 | **Cash:** $76,452.60 (80.9%) | **Deployed:** $17,993.04 (19.1%)
+- **Weekly trades:** 1/3 | **Daytrade count:** 0
+
+| Ticker | Shares | Entry | Pre-mkt Price | Unrealized P&L | Stop |
+|--------|--------|-------|--------------|----------------|------|
+| HON | 79 | $211.95 | $227.76 | +$1,248.99 (+7.46%) | 10% trail GTC (HWM $238.66; stop $214.794; buf 5.69%; exp **Dec 23** ⚠️ RENEW BY DEC 22) |
+
+#### Market Context
+- **WTI:** ~$77.00/bbl (Asian hours rebound; Jan '27 futures +0.71% to $77.75; below $82 gate — XOM blocked)
+- **Brent:** ~$84.77 (Dec 11 close; small Mon rebound after last week's −6% drop)
+- **SPX futures:** +0.59–0.8% premarket; S&P 500 posted back-to-back weekly losses (−3.2% last week)
+- **VIX:** 23.25 (Dec 11 close); elevated vs 50-day avg 20.62 — moderate-high fear
+- **10yr yield:** ~4.88–4.90% (est Dec 14); still above 4.5% gate → all P/E >40 names blocked
+- **Today's releases:** No major US data Monday; **PPI Tue Dec 15 at 8:30 AM ET** (no new entries today — data-event window)
+- **Oracle (ORCL)** reports fiscal Q2 FY27 after close tonight — key AI-trade signal for the week
+- **Micron (MU)** reports Thursday Dec 17
+
+#### HON Update
+- HON -3.36% AH recently on cautious 2027 margin/growth guidance miss (adj EPS $2.08 vs $2.164 est)
+- Premarket: $227.76 (vs Dec 11 close $229.79, −0.89%)
+- Stop buffer 5.69% — above 3% overnight floor; stop LOCKED below HWM $238.66
+- JP Morgan maintains Overweight, PT $260 — thesis intact but monitor for further guidance deterioration
+- ⚠️ Stop order expires Dec 23 — RENEW DEC 22 (do not renew today; would lower stop to $204.98 < current $214.794)
+
+#### Sector Momentum YTD 2026
+- **#1 Energy (XLE):** +38–43% YTD — crude headwinds this week
+- **#2 Consumer Staples:** +21%
+- **#3 Health Care:** +20%
+- **Industrials:** Mid-teens (HON thesis sector)
+- **Laggards:** Communication Services ~−10%, Consumer Discretionary ~−5%
+
+#### Trade Ideas
+1. **HON** — HOLD: Stop buffer 5.69%; JP Morgan Overweight PT $260; 2027 guidance cautious but no thesis break. Industrial automation thesis intact. Watch Dec 15 PPI reaction.
+2. **XOM** — BLOCKED: WTI $77/bbl well below $82 gate; gate reset at 0/2. No entry until 2 consecutive sessions above $82.
+3. **ORCL** — WATCH: Reports after close tonight. P/E ~30x (not yield-gated). If strong AI-cloud beat → potential entry Dec 15. Must wait for PPI first (8:30 AM Dec 15). Catalyst pending.
+
+#### Risk Factors
+1. 10yr yield ~4.89% → all P/E >40 growth names blocked; broad valuation pressure
+2. VIX 23.25 — elevated; market in recovery mode from FOMC-driven sell-off
+3. WTI $77 — energy gate closed; Iraq supply + Middle East de-escalation weighing on oil
+4. HON 2027 guidance miss — monitor for downgrade cascade or further AH selling
+5. HON stop buffer 5.69% (narrowing; below 7% tighten threshold); expiry Dec 23
+6. PPI Dec 15 (8:30 AM ET) — no new entries today; data-event window
+7. Oracle earnings Dec 14 AMC — AI trade signal; miss could renew tech sell-off
+
+#### Decision: **HOLD**
+- HON: HOLD — $227.76, +7.46%, buffer 5.69% (above floor). Cautious 2027 guidance a risk but thesis intact.
+- XOM: PASS — WTI gate reset; needs 2 sessions above $82.
+- ORCL: WATCH — potential Dec 15 entry if tonight's earnings beat and PPI benign.
+- **No new entries today — data-event window (PPI Dec 15) + elevated VIX + all existing gates closed.**
+- **Patience > activity. Deployment 19.1% — severely underdeployed, but no eligible entries today.**
+
+#### Critical Actions
+1. ⚠️ **Renew HON stop by Dec 22** — do NOT renew today (would lower stop to $204.98 < current $214.794)
+2. **Monitor Oracle after close** — strong beat → evaluate ORCL entry Dec 15 post-PPI
+3. **Monitor WTI daily** — XOM gate needs 2 consecutive sessions >$82
+4. **Monitor 10yr yield** — AVGO unlock needs yield < 4.5% for 2+ sessions
+5. **Watch PPI Dec 15, Retail Sales Dec 16** — no new entries until after PPI
+
+_Sources: Alpaca API live Dec 14 2026; FXStreet (WTI Dec 14); CNBC (SPX futures Dec 13-14); InsiderFinance (VIX); Saxo Market Quick Take (Dec 14); Finexus (HON AH drop); Portfolio Terminal (Treasury yields); Investing.com (sector performance); Tradingpedia (XOM Dec 11)_
