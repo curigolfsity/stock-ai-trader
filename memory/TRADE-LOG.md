@@ -8019,3 +8019,14 @@ _Midday Dec 11: No triggers. HON HOLD (+8.92%, buf 6.96%, +1.63% intraday). All 
 | 2026-09-24 | HON | LONG | 79 | $211.95 | FILLED | 10% GTC (order 8303e452; HWM $238.66; stop $214.794; buf 4.98% ⚠️; exp **Dec 23** ⚠️ RENEW DEC 22) | Industrial automation post-spinoff; Q2 FY26 profit surged, FY26 view raised; analyst avg target $254 | ~$254 (+20%) | 2:1 |
 
 _Midday Dec 14: No triggers. HON HOLD (+6.65%, buf 4.98% ⚠️ narrowing). PPI window (Dec 15) blocks new entries. Oracle reports AMC tonight — evaluate ORCL entry Dec 15 post-PPI if beat. Stop renewal: Dec 22. Equity $94,326._
+
+---
+
+### Dec 14 — EOD Snapshot (Day 162, Monday)
+**Portfolio:** $94,353.21 | **Cash:** $76,452.60 (81.0%) | **Day P&L:** −$92.43 (−0.10%) | **Phase P&L:** −$5,646.79 (−5.65%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| HON | 79 | $211.95 | $226.59 | −0.51% | +$1,156.56 (+6.91%) | 10% trail GTC (HWM $238.66; stop $214.794; buf 5.21%; exp **Dec 23** ⚠️ RENEW DEC 22) |
+
+**Notes:** Day 162 (Monday). HON declined −0.51% to $226.59, intraday loss −$92.43; industrial automation thesis intact. Unrealized P&L +$1,156.56 (+6.91%); trailing stop HWM $238.66, stop $214.794, buffer 5.21% — slightly improved from midday (4.98%). No trades executed today. PPI tomorrow Dec 15 (8:30 AM ET) — data-event window in effect; evaluate ORCL entry Dec 15 post-PPI if AI-cloud beat confirmed. Deployment 19.0% — far below 75–85% target but all entry gates closed (WTI <$82, 10yr >4.5%). Weekly trades: 0/3 (new week). ⚠️ PRIORITY: Renew HON stop by Dec 22; monitor 10yr yield and WTI for entry gates.
