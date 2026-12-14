@@ -7982,3 +7982,40 @@ _Midday Dec 11: No triggers. HON HOLD (+8.92%, buf 6.96%, +1.63% intraday). All 
 | HON | 79 | $211.95 | $229.79 | +1.16% | +$1,409.36 (+8.42%) | 10% trail GTC (HWM $238.66; stop $214.794; buf 6.53%; exp **Dec 23** ⚠️ RENEW BY DEC 22) |
 
 **Notes:** Day 161 (Friday). HON advanced +1.16% to $229.79, recovering from prior day's macro-driven decline; industrial automation thesis intact. Unrealized P&L +$1,409.36 (+8.42%); trailing stop HWM $238.66, stop $214.794, buffer 6.53% — below HWM, stop locked. No trades executed today. WTI ~$80.25 (below $82 gate), 10yr yield ~5.01% (above 4.5% gate) — all entry gates closed. Deployment at 19.2% — far below 75–85% target but no eligible entries this session. Weekly trades: 1/3. ⚠️ PRIORITY NEXT WEEK: Monitor WTI for $82+ sessions for XOM gate reset; watch 10yr yield drop below 4.5% for AVGO; renew HON stop by Dec 22.
+
+---
+
+### Midday Scan — 2026-12-14 (Day 162, Monday)
+
+**Account (midday ~11:14 AM ET):** Equity $94,326.35 | Cash $76,452.60 (81.1%) | Deployed $17,857.95 (18.9%) | Day P&L −$135.09 (−0.14%) | Phase P&L −$5,673.65 (−5.67%) | Weekly trades: 1/3 | Daytrade count: 0
+
+#### STEP 3 — Cut at −7%
+- HON unrealized_plpc +6.653% ($226.05): NOT triggered ✓
+
+#### STEP 4 — Stop Tighten
+- HON +6.653% — below +15% threshold ($243.74): no tightening ✓
+- Trailing stop HWM $238.66; stop $214.794; buffer 4.98% (⚠️ narrowing — below 5%) ✓
+- Price $226.05 below HWM $238.66 — stop auto-advance locked
+
+#### STEP 5 — Thesis Check
+- **HON: INTACT** — $226.05, +6.653% unrealized; −0.751% intraday
+  - 2027 guidance cautious (noted pre-market AH miss); JP Morgan maintains Overweight PT $260
+  - No new negative catalyst found Dec 14; industrial automation thesis valid
+  - HOLD
+
+#### STEP 6 — Research
+- **10yr yield:** ~4.88% (Dec 11 close, est similar Dec 14) — above 4.5% gate; all P/E >40 names blocked
+- **WTI:** ~$77/bbl (pre-market Dec 14) — well below $82 gate; XOM/energy entries blocked
+- **PPI Dec 15 (8:30 AM ET):** Data-event window in effect — no new entries today
+- **Oracle (ORCL):** Reports after close tonight; if AI-cloud beat → evaluate entry Dec 15 post-PPI
+- **HON stop buffer:** 4.98% — narrowing (was 5.69% pre-market); above 3% overnight floor; no manual cut triggered; monitor closely
+
+#### Actions Taken
+- None. No −7% cut triggers. No stop tightening. No thesis breaks. No new entries.
+
+#### Open Positions (updated)
+| Date | Ticker | Side | Shares | Avg Entry | Status | Trail Stop | Thesis | Target | R:R |
+|------|--------|------|--------|-----------|--------|------------|--------|--------|-----|
+| 2026-09-24 | HON | LONG | 79 | $211.95 | FILLED | 10% GTC (order 8303e452; HWM $238.66; stop $214.794; buf 4.98% ⚠️; exp **Dec 23** ⚠️ RENEW DEC 22) | Industrial automation post-spinoff; Q2 FY26 profit surged, FY26 view raised; analyst avg target $254 | ~$254 (+20%) | 2:1 |
+
+_Midday Dec 14: No triggers. HON HOLD (+6.65%, buf 4.98% ⚠️ narrowing). PPI window (Dec 15) blocks new entries. Oracle reports AMC tonight — evaluate ORCL entry Dec 15 post-PPI if beat. Stop renewal: Dec 22. Equity $94,326._

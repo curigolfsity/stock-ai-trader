@@ -13355,3 +13355,14 @@ _Sources: Alpaca API live Dec 11 2026; WebSearch Dec 11 2026_
 5. **Watch PPI Dec 15, Retail Sales Dec 16** — no new entries until after PPI
 
 _Sources: Alpaca API live Dec 14 2026; FXStreet (WTI Dec 14); CNBC (SPX futures Dec 13-14); InsiderFinance (VIX); Saxo Market Quick Take (Dec 14); Finexus (HON AH drop); Portfolio Terminal (Treasury yields); Investing.com (sector performance); Tradingpedia (XOM Dec 11)_
+
+### Midday Addendum — 2026-12-14 (~11:14 AM ET)
+- **HON:** $226.05, −0.751% intraday from $227.76; unrealized +6.653% (+$1,113.90) — no thesis break; HOLD
+- **Stop:** HWM $238.66, stop $214.794, buffer 4.98% ⚠️ — below 5%, narrowing; above 3% overnight floor; no cut triggered; renewal deferred to Dec 22
+- **10yr yield:** ~4.88% (Dec 11; est similar today) — above 4.5% gate; all P/E >40 names blocked
+- **WTI:** ~$77/bbl — well below $82 gate; XOM entry blocked
+- **PPI Dec 15 (8:30 AM ET):** Data-event window — no new entries today
+- **Oracle (ORCL):** Reports AMC tonight; P/E ~30x (not yield-gated); if AI-cloud beat → evaluate ORCL entry Dec 15 post-PPI
+- **No new entries today** — deployment 18.9%; all gates closed
+
+_Sources: Alpaca API live Dec 14 2026; WebSearch Dec 14 2026 (10yr yield AdvisorPerspectives Dec 11; WTI pre-market estimate)_
