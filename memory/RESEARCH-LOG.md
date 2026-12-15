@@ -13467,3 +13467,31 @@ _Sources: Alpaca API live Dec 14 2026; WebSearch Dec 14 2026 (10yr yield Advisor
 6. **Micron (MU) Dec 17 AMC** — DRAM/HBM catalyst; evaluate for entry post-report
 
 _Sources: Alpaca API live 2026-12-15 (~5:07 AM ET); WebSearch Dec 15 2026 (FXStreet WTI Dec 15; oilpriceapi.com Dec 15 02:41 UTC; stockanalysis.com ORCL Q2 FY27; CNBC ORCL Dec 14; Yahoo Finance ORCL premarket; 247wallst.com SPX Dec 14; BLS PPI schedule Dec 15; tokenpost.com PPI consensus; unusualwhales.com week-ahead Dec 13; newsquawk.com HON; benzinga.com HON)_
+
+### Midday Addendum — 2026-12-15 (~11:14 AM ET)
+
+**PPI Nov 2026 actual (8:30 AM ET release):**
+- Headline MoM: −0.1% (energy −6.8% drove it lower) | YoY: +5.7% vs 5.9% est — COOL
+- Core MoM: +0.4% vs 0.2% est — HOT
+- Verdict: MIXED — headline benign but core monthly hotter; no clean rate-relief signal
+
+**ORCL update:**
+- Trading ~$108 (ask $108.40, bid $107.67 at ~11:14 AM ET)
+- Pre-market plan was entry $98–103 at open IF PPI benign and ORCL held premarket gain
+- Entry window PASSED — ORCL already up $5–10 above plan range; R:R at $108 with 10% stop ($97.20) and $125 target ≈ 1.6:1 (below 2:1 gate); no entry
+- ORCL beat (rev +38%, cloud infra +146%) is priced in; FCF negative concern remains
+
+**HON update:**
+- Current: $221.07 (−1.38% intraday from $224.17 yesterday close; −0.27% account day P&L)
+- Unrealized: +$720.48 (+4.303%) — no −7% cut trigger
+- Stop buffer: 2.84% ⚠️ BELOW 3% overnight floor
+- 3% buffer threshold: price must be ≥ $221.44; current $221.07 is BELOW
+- Overnight rule TRIGGERED: **plan manual cut at Dec 16 open if HON closes ≤ $221.44**
+- No HON-specific catalyst; macro-driven decline; thesis intact
+
+**Decision: HOLD through close; watch closely**
+- Monitor HON close vs $221.44 (3% buffer threshold)
+- If closes below → manual cut at Dec 16 open (per overnight rule)
+- If closes above → no action; re-evaluate at Dec 16 pre-market
+
+_Sources: Alpaca API live 2026-12-15 (~11:14 AM ET); FXStreet PPI Dec 15 2026; BLS PPI news release; TTNews PPI Nov 2026_
