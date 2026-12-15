@@ -13366,3 +13366,104 @@ _Sources: Alpaca API live Dec 14 2026; FXStreet (WTI Dec 14); CNBC (SPX futures 
 - **No new entries today** — deployment 18.9%; all gates closed
 
 _Sources: Alpaca API live Dec 14 2026; WebSearch Dec 14 2026 (10yr yield AdvisorPerspectives Dec 11; WTI pre-market estimate)_
+
+---
+
+## Pre-Market Research — 2026-12-15 (Day 163, Tuesday)
+
+### Account Snapshot (~5:07 AM ET)
+| Metric | Value |
+|--------|-------|
+| Equity | $94,345.31 |
+| Cash | $76,452.60 (81.0%) |
+| Deployed | $17,892.71 (19.0%) |
+| Phase P&L | −$5,654.69 (−5.65%) |
+| HON unrealized | +$1,148.66 (+6.86%) |
+| HON stop buf | 5.17% ⚠️ (HWM $238.66; stop $214.794; exp **Dec 23** → RENEW DEC 22) |
+| Weekly trades | 0/3 |
+| Daytrade count | 0 |
+
+**HON position:** 79 shares @ avg $211.95 | Current $226.49 | 10% trail GTC (order 8303e452)
+
+### Market Context
+
+#### Oil & Macro
+- **WTI:** ~$77.50/bbl | **Brent:** ~$84.68 — well below $82 gate; down ~25% over prior 6 weeks; XOM blocked (0/2 sessions above $82)
+- **S&P 500:** Closed ~6,984 Dec 14 (−1.15%); −3.16% weekly; −6.55% monthly — broad multi-week weakness
+- **VIX:** ~18 est (Dec 2–3 close was ~18; Dec 9 FOMC hike confirmed elevated fear regime)
+- **10yr yield:** ~5.0–5.26% (est, range from Oct–Dec data) — well above 4.5% gate; all P/E >40 names blocked; Polymarket pricing 77% Jan Fed hike — rate environment remains hostile
+
+#### Today's Catalysts & Releases
+- **PPI Nov 2026 — 8:30 AM ET TODAY** ⚡ Data-event window active pre-report
+  - Consensus: headline −0.2% MoM (+5.9% YoY), core +0.2% MoM
+  - October print was hot (+0.3% MoM, +6.5% YoY); a benign Nov print would ease rate pressure
+  - HOT print → yield spike → sell-off risk; COOL print → rate relief, ORCL entry window opens
+- **Oracle (ORCL) — Beat AMC Dec 14** ✅
+  - Revenue +38% to $22.1B (est $21.3B) | Cloud infra +146% | Adj EPS $2.04 vs $1.89 est
+  - Guidance: 36–40% revenue growth, EPS $2.03–$2.11 — at/above consensus
+  - Risk: FCF negative −$24.4B; backlog slipped $664B→$638B (−4%)
+  - Stock: AH bid $94.41 / ask $102.75; premarket est. +~3%; stock down ~50% from 52-wk high $250.25
+  - P/E ~30x — NOT yield-gated (gate only blocks P/E >40)
+- **Micron (MU):** Reports Dec 17 (Thursday) AMC — upcoming DRAM/HBM signal
+
+#### HON Update
+- Current: $226.49 | Unrealized +6.86% (+$1,148.66) | AH bid $216.35 (thin/unreliable)
+- No new major negative catalyst Dec 15; Q4 2027 earnings on Jan 28, 2027
+- Reverse split from earlier 2026 fully reflected in price/EPS guidance ($7.90–$8.30 adj FY26)
+- Thesis: Industrial automation post-spinoff; JP Morgan Overweight PT $260 — INTACT
+- ⚠️ Stop buffer 5.17% (narrowing); stop expiry Dec 23 → **RENEW DEC 22**
+
+#### Sector Momentum (est. YTD through early Dec)
+- Energy: Down ~11% in Nov; XLE headwinds persist — worst recent performer
+- Industrials: Outperforming; HON thesis sector — positive
+- Technology: Mixed; XLK ~−2% YTD est
+- Communication Services: Down ~−17% QTD — laggard
+- Consumer Discretionary: Weak
+
+### Trade Ideas
+
+| # | Ticker | Action | Catalyst | Entry (est) | Stop | Target | R:R | Gate |
+|---|--------|--------|----------|-------------|------|--------|-----|------|
+| 1 | HON | HOLD | Industrial automation; JP Morgan PT $260; thesis intact | — | $214.794 | ~$254 | — | Active trail GTC |
+| 2 | ORCL | EVALUATE post-PPI | Cloud infra +146%; rev +38%; beat on EPS+rev; AI infra spend | ~$98–103 | 10% trail | ~$120–130 (+20%) | 2:1 | P/E ~30x ✓; yield gate ✓; trades 0/3 ✓; positions 1→2 ✓; cash $76k ✓ |
+| 3 | XOM | BLOCKED | WTI $77.50 — well below $82 gate; 0/2 sessions | — | — | — | — | WTI gate closed |
+
+**ORCL entry gate check (if PPI benign):**
+- Positions after fill: 2 ≤ 6 ✓
+- Weekly trades after fill: 1 ≤ 3 ✓
+- Position cost (~$18,800 at ~100/sh × 188 shares): ≤ 20% equity ($18,869) ✓
+- Position cost ≤ cash ($76,452) ✓
+- daytrade_count: 0 < 3 ✓
+- P/E ~30x — NOT blocked by 10yr yield gate (gate only blocks P/E >40) ✓
+- FOMC window: Dec 9 FOMC passed — no active window ✓
+- Known hard regulatory/tariff binary within 30 days: none confirmed ✓
+
+### Risk Factors
+1. PPI hot print (above consensus) → yield spike → ORCL thesis and equity sell-off; keeps all entry gates closed
+2. 10yr yield ~5%+ — hostile rate environment; Polymarket 77% Jan hike — no near-term relief
+3. VIX ~18 — moderate fear; market −6.55% over 1 month signals broad distribution
+4. ORCL: FCF negative (−$24.4B); backlog slipping ($638B from $664B) — muted AH reaction despite solid beat
+5. HON stop buffer 5.17% (narrowing); AH bid $216 (unreliable but monitor at open); expiry Dec 23
+6. Market in confirmed downtrend: S&P −3.16% weekly, −6.55% monthly — entry risk elevated
+7. ORCL price uncertainty: AH spread $94–$103; actual open price may gap unpredictably post-PPI
+
+### Decision: **HOLD (pre-PPI window); Conditional ORCL evaluate post-8:30 AM**
+
+- **Pre-PPI (before 8:30 AM ET): NO new entries** — data-event window active
+- **HON: HOLD** — no −7% cut triggered (+6.86%); no tighten (+15% threshold = $243.74, not reached); thesis intact
+- **ORCL: EVALUATE at open** — IF PPI at/below consensus AND ORCL holds premarket +3%:
+  - Entry ~$98–103 at market open; 10% trailing stop; target ~$120 (+20%)
+  - Max ~185–188 shares (~$18,800, 20% equity cap)
+  - If PPI hot or ORCL fades pre-open → PASS; default is HOLD
+- **XOM: BLOCKED** — WTI $77.50 gate closed; needs 2 consecutive sessions >$82
+- **Deployment: 19.0% — far below 75–85% target; patience > forced activity in weak market**
+
+### Critical Actions
+1. ⚠️ **Renew HON stop by Dec 22** — current exp Dec 23; set 10% trail on new GTC order
+2. **Monitor PPI at 8:30 AM ET** — ORCL entry window opens ONLY if print benign
+3. **Monitor ORCL at open** — hold premarket gain? Confirm catalyst; if enters, place 10% GTC trail immediately
+4. **Monitor HON at open** — AH bid $216 suggests possible gap down; check vs $214.794 stop
+5. **Monitor WTI daily** — XOM gate needs 2 consecutive sessions >$82
+6. **Micron (MU) Dec 17 AMC** — DRAM/HBM catalyst; evaluate for entry post-report
+
+_Sources: Alpaca API live 2026-12-15 (~5:07 AM ET); WebSearch Dec 15 2026 (FXStreet WTI Dec 15; oilpriceapi.com Dec 15 02:41 UTC; stockanalysis.com ORCL Q2 FY27; CNBC ORCL Dec 14; Yahoo Finance ORCL premarket; 247wallst.com SPX Dec 14; BLS PPI schedule Dec 15; tokenpost.com PPI consensus; unusualwhales.com week-ahead Dec 13; newsquawk.com HON; benzinga.com HON)_
