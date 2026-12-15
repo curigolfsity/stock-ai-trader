@@ -8065,3 +8065,14 @@ _Midday Dec 14: No triggers. HON HOLD (+6.65%, buf 4.98% ⚠️ narrowing). PPI 
 | 2026-09-24 | HON | LONG | 79 | $211.95 | FILLED | 10% GTC (order 8303e452; HWM $238.66; stop $214.794; buf 2.84% ⚠️ BELOW 3%; exp **Dec 23** ⚠️ RENEW DEC 22) | Industrial automation post-spinoff; Q2 FY26 profit surged, FY26 view raised; analyst avg target $254 | ~$254 (+20%) | 2:1 |
 
 _Midday Dec 15: No triggers. HON HOLD (+4.30%, buf 2.84% ⚠️ BELOW 3%). PPI mixed (headline cool, core hot). ORCL entry passed ($108 > $98-103 plan; R:R <2:1). ⚠️ CRITICAL: Plan manual cut at Dec 16 open if HON closes below $221.44 (3% buffer). Stop renewal: Dec 22. Equity $93,903._
+
+---
+
+### Dec 15 — EOD Snapshot (Day 163, Tuesday)
+**Portfolio:** $93,745.70 | **Cash:** $76,452.60 (81.5%) | **Day P&L:** −$416.33 (−0.44%) | **Phase P&L:** −$6,254.30 (−6.25%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| HON | 79 | $211.95 | $218.90 | −2.35% | +$549.05 (+3.28%) | 10% trail GTC (HWM $238.66; stop $214.794; buf 1.88% ⚠️ BELOW 3%; exp **Dec 23** ⚠️ RENEW DEC 22) |
+
+**Notes:** Day 163 (Tuesday). HON declined −2.35% to $218.90, continuing macro-driven pressure from PPI mixed signals (headline cool −0.1% MoM, core hot +0.4% MoM). Unrealized P&L +$549.05 (+3.28%); trailing stop HWM $238.66, stop $214.794, buffer now 1.88% — critically below the 3% overnight floor. Strategy rule triggered: plan manual cut at Dec 16 open. No trades today; weekly count 0/3. ORCL entry skipped (live price $108 above $98–103 plan window, R:R <2:1 at current price). ⚠️ CRITICAL ACTION DEC 16 OPEN: Execute manual cut on HON — price $218.90 is below the $221.44 (3% buffer) threshold, overnight buffer 1.88% mandates cut at open per strategy sell-side rules. Stop renewal deadline Dec 22 still active.
