@@ -13495,3 +13495,62 @@ _Sources: Alpaca API live 2026-12-15 (~5:07 AM ET); WebSearch Dec 15 2026 (FXStr
 - If closes above → no action; re-evaluate at Dec 16 pre-market
 
 _Sources: Alpaca API live 2026-12-15 (~11:14 AM ET); FXStreet PPI Dec 15 2026; BLS PPI news release; TTNews PPI Nov 2026_
+
+---
+
+### Pre-Market — 2026-12-16 (Day 164, Wednesday)
+
+**Account Snapshot (~5:07 AM ET):**
+- Equity: $93,617.72 | Cash: $76,452.60 (81.7%) | Deployed: $17,165.12 (18.3%)
+- Phase P&L: −$6,382.28 (−6.38%) | Weekly trades: 0/3 | Daytrade count: 0
+- Balance as-of: 2026-12-15
+
+**Open Positions:**
+| Ticker | Shares | Entry | Pre-mkt Price | Unrealized P&L | Stop | Buffer |
+|--------|--------|-------|---------------|----------------|------|--------|
+| HON | 79 | $211.95 | $217.28 | +$421.07 (+2.52%) | $214.794 GTC trail 10% (HWM $238.66; exp Dec 23) | 1.14% ⚠️ BELOW 3% → CUT AT OPEN |
+
+**Market Context:**
+- WTI: ~$76.35/bbl | Brent: ~$84.52/bbl — below $82 XOM entry gate (blocked)
+- S&P 500 futures: +0.8% (bounce attempt after Dec 15 −1.3% close at 6,893); rally not confirmed
+- VIX: 25.40 — elevated, "high vol bear" regime; Jan futures 23.6
+- Retail Sales 8:30 AM ET — data event window; no new entries before this release
+- Industrial Production 9:15 AM ET; Flash PMIs 2:45 PM ET
+- Market headwinds: 85% Jan rate-hike probability (CME FedWatch); world stocks at lowest since April
+- Nvidia under pressure — CEO Jensen Huang testimony re: foreign affairs/national security concerns
+- HON news: No new negative catalyst; analysts maintain bullish targets ($260 JPM, $273 Citi, $278 BMO); macro/rate-driven decline
+
+**Earnings Today:**
+- Pre-open: Jabil (JBL) 7:30 AM, ABM Industries (ABM), Toro (TTC) — not in watchlist
+- After close: **Micron (MU)** — DRAM/HBM catalyst; primary watch for Dec 17 entry
+
+**Sector Momentum YTD:**
+- #1 Energy ~+30–39% (WTI gate still blocked)
+- #2 Semiconductors ~+4–34% (MU +148–155% YTD — momentum strong)
+- Industrials soft near-term; HON −6.2% in 1 week (macro, not thesis-specific)
+
+**HON Overnight Rule:**
+- EOD Dec 15: $218.90 — below $221.44 (3% buffer threshold)
+- Pre-mkt Dec 16: $217.28 — buffer 1.14% (stop $214.794)
+- **Strategy rule TRIGGERED: execute manual cut at 9:30 AM ET open**
+- Estimated P&L at cut: +$421 (+2.52%); preserves gain vs. trailing stop hitting $214.794 (−0.26%)
+
+**Trade Ideas:**
+1. **MU (Micron) — Dec 17 entry IF beat tonight:** DRAM/HBM demand tailwind; semis #2 YTD momentum; R:R target ~$180+ (10% stop, 20%+ upside); wait for earnings confirmation. Entry gate: beat + positive guidance, no macro shock overnight.
+2. **NVDA — WAIT:** Under regulatory pressure; testimony risk; pass until resolution.
+3. **XOM — BLOCKED:** WTI $76.35, gate requires 2 consecutive sessions >$82.
+
+**Risk Factors:**
+1. VIX 25.4 — bear regime; market still in distribution phase
+2. 85% Jan rate-hike probability — hostile environment for high-multiple names
+3. Retail Sales (8:30 AM ET) — if miss, amplifies sell-off; market bounce unconfirmed
+4. HON cut at open removes only deployed position → 100% cash (deployment far below 75-85% target)
+5. MU: earnings binary; miss could extend semi weakness
+
+**Decision: HOLD (new entries) | CUT HON at open**
+- **HON: EXECUTE MANUAL CUT at 9:30 AM ET open** — overnight buffer rule mandates it
+- **New entries: HOLD until after 8:30 AM Retail Sales data event**
+- **MU: Monitor after-close earnings; evaluate Dec 17 entry if beat + guidance strong**
+- **Priority: HON stop renewal by Dec 22 (moot if cut today); MU entry Dec 17 if confirmed**
+
+_Sources: Alpaca API live 2026-12-16 (~5:07 AM ET); WebSearch Dec 16 2026 (oilpriceapi.com WTI Dec 16; Saxo Market Quick Take Dec 16; Yahoo Finance VIX Dec 15; earningswhispers.com Dec 16; helious.io calendar Dec 2026; chartrow.com sector YTD; gurufocus.com HON Dec 15; CNBC HON quote)_
