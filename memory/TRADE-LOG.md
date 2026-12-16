@@ -8128,3 +8128,12 @@ _Market-Open Dec 16: HON manual cut FILLED ~$215.92. Realized P&L +$313.63 (+1.8
 _No open positions. 100% cash._
 
 _Midday Dec 16: HON exit confirmed +$313.63. 100% cash. MU reports Dec 17 AMC — evaluate Dec 18 entry. SPY ~$689 continued distribution. No -7% triggers, no stops to tighten._
+
+---
+
+### Dec 16 — EOD Snapshot (Day 164, Wednesday)
+**Portfolio:** $93,510.64 | **Cash:** $93,510.64 (100%) | **Day P&L:** −$107.08 (−0.11%) | **Phase P&L:** −$6,489.36 (−6.49%)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+**Notes:** Day 164 (Wednesday). No open positions; 100% cash following HON manual exit at market open (overnight buffer rule: 1.88% < 3% threshold). HON sold ~$215.92, realized P&L +$313.63 (+1.88%); HON continued lower to ~$209 AH, confirming correct exit. Day P&L −$107.08 from minor cash-drag adjustment. Trades today: 1 (HON exit); trades this week: 1/3. MU reports Dec 17 AMC — evaluate entry Dec 18 session if beat + strong guidance (10yr yield gate does not apply; MU P/E ~5x). SPY ~$689 in distribution. No stops to manage overnight. Next action: Dec 18 open — assess MU earnings result for entry.
