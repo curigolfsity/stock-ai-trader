@@ -13554,3 +13554,30 @@ _Sources: Alpaca API live 2026-12-15 (~11:14 AM ET); FXStreet PPI Dec 15 2026; B
 - **Priority: HON stop renewal by Dec 22 (moot if cut today); MU entry Dec 17 if confirmed**
 
 _Sources: Alpaca API live 2026-12-16 (~5:07 AM ET); WebSearch Dec 16 2026 (oilpriceapi.com WTI Dec 16; Saxo Market Quick Take Dec 16; Yahoo Finance VIX Dec 15; earningswhispers.com Dec 16; helious.io calendar Dec 2026; chartrow.com sector YTD; gurufocus.com HON Dec 15; CNBC HON quote)_
+
+---
+
+### Afternoon Addendum — 2026-12-16 (~4:15 PM ET close)
+
+**HON Cut Confirmed:**
+- HON filled ~$215.92 at open (est. from equity calc). Realized P&L +$313.63 (+1.88%).
+- HON closed ~$209 AH — further decline confirms overnight buffer exit was correct.
+- Account now 100% cash: equity $93,510.64.
+
+**MU Earnings Date Correction:**
+- MU reports Q1 FY2027 on **Dec 17 AMC** (not Dec 16 as noted pre-market).
+- Current MU ~$779 (bid $775/ask $784). YTD #2 sector (semis) momentum intact.
+- Q1 FY2027 guidance: Rev $61.5B ± $1.5B, Non-GAAP EPS $38.15 ± $1.00 (consensus slightly above: $61.83B/$38.29). Options pricing 9.77% move.
+- **Plan: Evaluate MU entry Dec 18 if Dec 17 print is beat + guidance strong + no macro shock overnight.**
+- Entry sizing: ~24 shares at ~$779 (20% of equity); 10% stop ~$701; target ~$935+ (2:1 R:R). P/E ~5x → yield gate does not apply.
+
+**Market:**
+- SPY closed ~$689 — continued distribution, bear regime consistent with pre-market read.
+- HON AH ~$209 — industrials under pressure; no re-entry thesis.
+
+**Watch Dec 17:**
+1. MU earnings (AMC Dec 17) — primary catalyst
+2. Any macro catalyst moving rates/yield
+3. MU post-earnings reaction pre-market Dec 18 before entry decision
+
+_Sources: Alpaca API live 2026-12-16 (~4:15 PM ET); WebSearch Dec 16 2026 (heygotrade.com MU preview; blofin.com MU Q1 FY2027 preview; coinotag.com MU options; tipranks.com MU earnings preview)_
