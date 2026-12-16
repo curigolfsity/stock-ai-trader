@@ -8076,3 +8076,26 @@ _Midday Dec 15: No triggers. HON HOLD (+4.30%, buf 2.84% ⚠️ BELOW 3%). PPI m
 | HON | 79 | $211.95 | $218.90 | −2.35% | +$549.05 (+3.28%) | 10% trail GTC (HWM $238.66; stop $214.794; buf 1.88% ⚠️ BELOW 3%; exp **Dec 23** ⚠️ RENEW DEC 22) |
 
 **Notes:** Day 163 (Tuesday). HON declined −2.35% to $218.90, continuing macro-driven pressure from PPI mixed signals (headline cool −0.1% MoM, core hot +0.4% MoM). Unrealized P&L +$549.05 (+3.28%); trailing stop HWM $238.66, stop $214.794, buffer now 1.88% — critically below the 3% overnight floor. Strategy rule triggered: plan manual cut at Dec 16 open. No trades today; weekly count 0/3. ORCL entry skipped (live price $108 above $98–103 plan window, R:R <2:1 at current price). ⚠️ CRITICAL ACTION DEC 16 OPEN: Execute manual cut on HON — price $218.90 is below the $221.44 (3% buffer) threshold, overnight buffer 1.88% mandates cut at open per strategy sell-side rules. Stop renewal deadline Dec 22 still active.
+
+---
+
+### Market-Open — 2026-12-16 (Day 164, Wednesday)
+
+**Account (~7:33 AM ET pre-market):** Equity $93,617.72 | Cash $76,452.60 | Deployed $17,165.12 (18.3%) | Weekly trades: 0/3 | Daytrade count: 0
+
+#### Actions Taken (pre-open)
+- **HON MANUAL CUT ORDERED — overnight buffer rule triggered**
+  - EOD Dec 15 close $218.90 < $221.44 (3% buffer threshold); pre-mkt $217.28, buffer 1.14%
+  - Strategy rule: "Overnight stop buffer < 3%: execute manual cut at the open — do not monitor intraday"
+  - Cancelled trailing stop order 8303e452-fb04-47ad-8a7c-fad2a1c0e247 (HWM $238.66; stop $214.794; exp Dec 23)
+  - Placed market sell order: 79 shares HON, day TIF → ID 8718ca9d-44bb-48ef-b12e-41811f2966ba | Status: pending_new
+  - Will fill at 9:30 AM ET market open
+  - Estimated exit: ~$217 (pre-mkt $217.28; actual fill TBD)
+  - Estimated P&L at fill: ~+$421 (+2.52%) vs entry $211.95
+
+#### Open Positions (post HON exit at open)
+| Date | Ticker | Side | Shares | Avg Entry | Status | Trail Stop | Thesis | Target | R:R |
+|------|--------|------|--------|-----------|--------|------------|--------|--------|-----|
+| 2026-12-16 | HON | SELL | 79 | $211.95 | SELL ORDER PLACED (order 8718ca9d; fills at open ~9:30 ET; trailing stop 8303e452 cancelled) | — | Overnight buffer rule exit: EOD Dec 15 $218.90, buffer 1.88% < 3% threshold → mandatory cut | — | — |
+
+_Market-Open Dec 16: HON manual cut ordered (overnight buffer rule). Sell order 8718ca9d pending market open 9:30 AM ET. Trailing stop 8303e452 cancelled. Estimated exit ~$217, est P&L ~+$421 (+2.52%). Post-cut: 100% cash (~$93,617 equity). New entries: HOLD until after 8:30 AM Retail Sales data. MU earnings tonight (AMC) → evaluate Dec 17 entry if beat._
