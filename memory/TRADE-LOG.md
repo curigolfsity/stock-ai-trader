@@ -8161,3 +8161,14 @@ _Midday Dec 16: HON exit confirmed +$313.63. 100% cash. MU reports Dec 17 AMC �
 - None. 100% cash. No triggers.
 
 _Midday Dec 17: 100% cash. No positions, no orders. No -7% cuts, no stop tightening, no thesis breaks. MU bid up ~3.4% to ~$828 ahead of tonight's AMC earnings. Plan: evaluate Dec 18 entry. No action taken._
+
+---
+
+### Dec 17 — EOD Snapshot (Day 165, Thursday)
+**Portfolio:** $93,510.27 | **Cash:** $93,510.27 (100%) | **Day P&L:** −$0.37 (−0.00%) | **Phase P&L:** −$6,489.73 (−6.49%)**
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day 165 (Thursday). No open positions; 100% cash all day. Zero trades today; weekly count holds at 1/3. MU reported earnings tonight AMC — will assess Dec 18 open for potential entry per plan (beat + strong Q2 guidance required). Day P&L effectively flat (−$0.37), purely cash-drag rounding. SPY continued distribution phase. No stops to manage overnight. Next action: Dec 18 open — evaluate MU post-earnings entry per pre-established plan.
