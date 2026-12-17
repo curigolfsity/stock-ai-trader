@@ -13628,3 +13628,10 @@ _Sources: Alpaca API live 2026-12-16 (~4:15 PM ET); WebSearch Dec 16 2026 (heygo
 - **If MU misses or guidance weak:** pass; re-evaluate semis sector standing
 
 _Sources: Alpaca API live 2026-12-17 (~10:07 AM UTC); WebSearch Dec 17 2026 (Benzinga chip stocks Dec 16; WiseView MU earnings preview; tickmill.com Dec 17 market outlook; stl.news Dec 17 market update; marketsunpacked.com Dec calendar; FT Portfolios sector YTD thru 12/1; oilpriceapi.com Dec 16; admiralmarkets.com Santa Claus rally 2026)_
+
+#### Afternoon Addendum — Midday Dec 17 (~11:04 AM ET)
+- **MU live quote:** Bid $827.86 / Ask $829.29 — up ~3.4% from Dec 16 close $801.79; pre-earnings momentum intact
+- **Sector:** Semis bid broadly; no adverse news intraday
+- **Account:** $93,510.27 | 100% cash | No positions | No orders
+- **Decision:** NO change. Hold cash. MU earnings AMC tonight (~4:30 PM ET); evaluate Dec 18 open for entry.
+- **No action taken.**
