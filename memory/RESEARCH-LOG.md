@@ -13581,3 +13581,50 @@ _Sources: Alpaca API live 2026-12-16 (~5:07 AM ET); WebSearch Dec 16 2026 (oilpr
 3. MU post-earnings reaction pre-market Dec 18 before entry decision
 
 _Sources: Alpaca API live 2026-12-16 (~4:15 PM ET); WebSearch Dec 16 2026 (heygotrade.com MU preview; blofin.com MU Q1 FY2027 preview; coinotag.com MU options; tipranks.com MU earnings preview)_
+
+---
+
+### Pre-Market — 2026-12-17 (Day 165, Thursday)
+
+**Account (~10:07 AM UTC / ~5:07 AM ET pre-market):** Equity $93,510.27 | Cash $93,510.27 (100%) | Buying Power $374,041.08 | Deployed $0 | Weekly trades: 1/3 (HON exit Dec 16) | Daytrade count: 0 | No open positions | No open orders
+
+#### Market Context
+- **WTI:** ~$76–78 (Dec 16 range; ~$78.01 OilPriceAPI intraday Dec 16) — below $82 WTI gate; Energy entry BLOCKED
+- **Brent:** ~$83–85 (Dec 16 range; ~$85.45 OilPriceAPI intraday Dec 16)
+- **S&P 500:** Closed ~6,974 Dec 16 (+1.17%); pre-market futures ~+0.5–1% heading into Dec 17
+- **VIX:** 23.77 (Dec 16 close, down from 25.40 — still elevated, above 19.4 historical avg)
+- **Philly Semi Index:** +6% Dec 16 — US-China chip cooperation + Apple $8.5B MU deal catalyst
+- **FOMC:** Rate hike Dec 9; 8 members project 3 hikes in 2027; Jan hike ~80% probability — hawkish
+- **10yr yield:** >4.5% (hawkish regime; high-multiple growth gated; MU P/E ~5x exempt)
+
+#### Today's Catalysts (Dec 17)
+- **MU earnings AMC tonight:** Q1 FY2027. Consensus $38.50 EPS / $62.28B revenue vs. guidance $38.15 ± $1.00 / $61.5B ± $1.5B. MU rose 7.88% to $801.79 Dec 16 on Apple $8.5B US-made memory deal. Conference call 4:30 PM ET. 4 consecutive beats historically.
+- **8:30 AM ET:** Initial jobless claims, Philly Fed Index, Housing Starts
+- **BoE + ECB rate decisions** (Dec 17 — ECB expected +0.25pp to 2.75%; BoE split)
+- **Dec 18:** BOJ decision + quarterly options/futures expiry (volatility risk)
+- **Dec 23:** US PCE inflation data
+
+#### Sector Momentum (Dec 2026)
+- **#1 Energy:** ~+39.75% YTD (through Dec 9) — WTI gate BLOCKED (~$76–78 vs. $82 required)
+- **#2 Semiconductors:** Mixed signal — YTD weakened from earlier highs; Philly Semi +6% Dec 16 on Apple/MU catalyst; monitoring for confirmation
+- **Industrials:** Under pressure — HON −6% in past week; sector soft near-term
+
+#### Trade Ideas
+1. **MU (Micron) — WAIT for tonight's binary:** Entry Dec 18 AM IF beat + Q2 guidance strong (watching >$65B Q2 rev target). Current price ~$801 (Dec 16 close). Position size: ~23 shares (~$18,500; 20% of equity). 10% stop ~$721. Target ~$960+ (2:1 R:R). P/E ~5x → 10yr yield gate exempt. Gates clear: post-FOMC (Dec 9+6 sessions), no tariff/regulatory binary on MU in 30d. Risk: miss or weak guidance = sharp drawdown.
+2. **NVDA — PASS:** Regulatory/tariff binary outstanding; re-entry requires binary to clear.
+3. **XOM — BLOCKED:** WTI $76–78 vs. $82 2-session gate requirement.
+
+#### Risk Factors
+1. MU earnings binary tonight — miss + weak Q2 guidance could extend semi weakness
+2. BOJ Dec 18 + options expiry — global rates/JPY volatility
+3. Hawkish Fed: 3 hikes projected 2027, Jan ~80% probability — hostile for growth
+4. VIX 23.77 — above historical avg, bear regime persists
+5. 100% cash → deployment well below 75–85% target; patience required until quality entry confirms
+
+#### Decision: HOLD (pending MU binary tonight)
+- **No new entries today** — MU earnings binary tonight; entering positions into the event violates discipline
+- **MU gate checklist for Dec 18 entry:** beat + Q2 guidance strong + no macro shock overnight + pre-market price within reasonable entry range
+- **If MU beats strong:** enter ~23 shares at market open Dec 18; set 10% GTC trailing stop immediately
+- **If MU misses or guidance weak:** pass; re-evaluate semis sector standing
+
+_Sources: Alpaca API live 2026-12-17 (~10:07 AM UTC); WebSearch Dec 17 2026 (Benzinga chip stocks Dec 16; WiseView MU earnings preview; tickmill.com Dec 17 market outlook; stl.news Dec 17 market update; marketsunpacked.com Dec calendar; FT Portfolios sector YTD thru 12/1; oilpriceapi.com Dec 16; admiralmarkets.com Santa Claus rally 2026)_
