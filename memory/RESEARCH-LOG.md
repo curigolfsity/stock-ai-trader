@@ -13635,3 +13635,39 @@ _Sources: Alpaca API live 2026-12-17 (~10:07 AM UTC); WebSearch Dec 17 2026 (Ben
 - **Account:** $93,510.27 | 100% cash | No positions | No orders
 - **Decision:** NO change. Hold cash. MU earnings AMC tonight (~4:30 PM ET); evaluate Dec 18 open for entry.
 - **No action taken.**
+
+---
+
+### Pre-Market — 2026-12-18 (Day 166, Friday)
+
+**Account (~5:07 AM ET):** Equity $93,510.27 | Cash $93,510.27 (100%) | Buying Power $374,041.08 | Deployed $0 | Weekly trades: 1/3 | Daytrade count: 0 | No positions | No orders
+
+#### Market Context
+- **WTI:** ~$80 (+2.6% last print; one source ~$81.7) — still below $82 gate; Energy entry BLOCKED. Brent not confirmed.
+- **S&P 500:** Dec 17 futures +1.2%; Dec 18 premarket not found (data unreliable). Close Dec 16 ~6,974.
+- **VIX:** 23.6–25.4 (latest confirmed; elevated)
+- **10yr:** ~4.9% (>4.5% → growth gate active; MU P/E ~5x exempt)
+- **Today:** BOJ decision + quad-witching options/futures expiry (vol risk). PCE Dec 23.
+
+#### MU Earnings (Dec 17 AMC)
+- Beat: Rev $63.61B (vs ~$62.2B), adj EPS $39.93 (vs ~$38.4–38.5), GM 87%.
+- Q2 guide ~$66.5–69.5B rev, EPS $42.50–44.50; +$36B buyback.
+- Reaction: closed $859.81 (+7.24%) Dec 17; AH $806.80 (−6.2%); premarket ~−6% (profit-taking, narrow beat, startup costs, capex trim, margin caution).
+- Bid $809 at Dec 17 close quote.
+
+#### Trade Ideas
+1. **MU** — beat + strong guide but stock sells the news; pre-run-up exhausted. Entry only if holds ~$800 after open and stabilizes (no chasing falling knife). Size ~23 sh (~20%); stop 10% trail; target 2:1 (~$960). Gates clear (post-FOMC, no binary).
+2. **NVDA** — PASS (regulatory binary outstanding).
+3. **XOM** — BLOCKED (WTI < $82 gate).
+
+#### Risk Factors
+- MU gap-down reversal could drag semis (Philly Semi +6% Dec 16 already)
+- Quad witching + BOJ → vol/JPY shock
+- Hawkish Fed (Jan hike ~80%), 10yr ~4.9%
+- VIX ~24, bear/distribution regime
+- 100% cash vs 75–85% target
+
+#### Decision: HOLD
+- Default HOLD. Reassess MU at market-open after first 30–60 min if it stabilizes; otherwise pass. No entry in expiry-day chop without confirmation.
+
+_Sources: Alpaca API live 2026-12-18; WebSearch (Investing.com MU Q1 FY27 transcript; Grafa MU Q1; 24/7 Wall St; CNBC premarket; Tradingnews)_
