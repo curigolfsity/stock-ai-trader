@@ -1670,3 +1670,61 @@ Rule adherence A (AMAT dual-rule exit clean; MSFT T+0 stop placed; GEV yield gat
 Rule adherence A (MSFT buffer-rule exit mechanically correct; HON stop never below 3%; PCE binary gate enforced; FOMC blackout awareness accurate; no process failures), risk management B (MSFT forced-cut executed correctly; HON buffer healthy; CVX/XOM correctly blocked pre-OPEC+), relative performance D (bot +0.94% vs S&P +5.6% = −4.66% gap; structural 81% cash deployment failure is the sole driver; worst relative week since the Nov 6 oil selloff; phase P&L −$5,239 / −5.24% after 28 weeks). Best rule adherence of the phase; worst relative result from cash drag in a +5.6% holiday rally.
 
 ---
+
+## Week ending 2026-12-18
+
+_Note: no review entries exist for weeks ending Dec 4 / Dec 11 (missed). Stats below cover Dec 14–18 only._
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $94,606.01 (Fri Dec 11 close — HON + cash) |
+| Ending portfolio | $93,510.27 (Fri Dec 18 — 100% cash) |
+| Week return | −$1,095.74 (−1.16%) |
+| S&P 500 week | ~+2.5–3% (est.: ~7,066 Dec 11 → ~7,200–7,260 Dec 18; Dec 14 −1.15%, Dec 15 −1.3%, Dec 16 +1.17%, Dec 17 +3.2% to 7,196.60; Dec 18 close unconfirmed) |
+| Bot vs S&P | ~−4% (est.) |
+| Trades | 1 (W:1 / L:0 / open:0) |
+| Win rate | 100% (1/1 closed) |
+| Best trade | HON +1.88% (+$313.63) |
+| Worst trade | N/A |
+| Profit factor | N/A (no losing trades) |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| HON | $211.95 (Sep 24) | ~$215.92 (Dec 16 open) | +$313.63 (+1.88%) | Overnight buffer rule: Dec 15 close $218.90, buffer 1.88% < 3% → manual cut at open. Peak unrealized was +$2,100+ (HWM $238.66); ~$1,800 of open gains given back before exit. HON ~$209 AH confirmed cut. |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | None. 100% cash, no open orders |
+
+### What Worked
+- Buffer rule executed mechanically Dec 16 — HON sold ~$215.92 vs ~$209 AH; avoided further ~3% loss
+- Dec 15 PPI-day: ORCL entry skipped (price $108 > plan $98–103, R:R <2:1) — discipline held
+- Gates respected: no entries during bear/distribution regime (SPY ~$689) until Dec 16
+- No PDT, order, or stop errors; GTC stop (exp Dec 23) cancelled cleanly with the exit
+
+### What Didn't Work
+- Bot −1.16% vs S&P ~+2.5–3% — Dec 16–17 rebound (+4.4% two days) missed entirely; 100% cash
+- HON round trip: +11% unrealized (Dec 4) → +1.88% realized; 10% trail too loose to protect gains in a macro-driven fade
+- MU: post-earnings beat (Dec 17 AMC) planned for Dec 18 entry; not executed — no workflow acted (HOLD default, stabilization confirmation required)
+- Deployment 0% at week end vs 75–85% target; 0/3 new entries all week (only an exit)
+- Weekly reviews for Dec 4 and Dec 11 were skipped
+
+### Key Lessons
+- Sitting 100% cash through a +4.4% two-day bounce costs ~$4K; the sharp V-rebounds in this phase (Weeks 15, 23, 28, now 30) repeat — a hold-default with no defined re-entry trigger is the failure mode
+- Conditional entry plans ("enter if stabilizes after 30–60 min") need an explicit workflow owner/time; otherwise midday/EOD runs only snapshot and nothing executes
+- Buffer-rule exits on a fading winner worked, but the profit was largely surrendered before the 3% floor tripped — HON's gain had no tighter protection between +15% proximity and the buffer break
+
+### Adjustments for Next Week
+- **Mon Dec 21:** Evaluate MU (if holds ~$800+, gates clear; ~23 sh ≤20%, 10% trail GTC, target ~$960 for 2:1). Define the decision explicitly at market-open run, not "reassess"
+- **PCE Dec 23:** no new entries on release day; enter Dec 21–22 or after the print
+- **Gates:** WTI ~$80 (<$82) blocks Energy; 10yr ~4.9% blocks P/E >40; Jan hike odds ~80% — favor low-multiple names (MU P/E ~5x exempt)
+- **Deployment:** target ≥50% by Dec 22 if a valid setup exists; max 3 new trades/week
+- Stale HON stop reminders (Dec 22/23) are void — no positions
+
+### Overall Grade: D+
+Rule adherence A− (buffer exit, ORCL skip, gates all correct; MU follow-through and two missed weekly reviews are process gaps), risk management B (exit preserved +$313; HON gains mostly surrendered), relative performance D (bot −1.16% vs S&P ~+2.5–3% = ~−4% gap; 100% cash into a sharp rebound). Phase P&L −$6,489.73 (−6.49%) after 30 weeks.
+
+---
