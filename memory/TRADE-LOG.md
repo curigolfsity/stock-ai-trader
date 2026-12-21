@@ -8184,3 +8184,15 @@ _Midday Dec 17: 100% cash. No positions, no orders. No -7% cuts, no stop tighten
 | — | — | — | — | — | — | — |
 
 **Notes:** Day 166 (Friday). No open positions, no open orders; 100% cash. Zero trades logged today; weekly count holds at 1/3. Equity unchanged vs Dec 17 ($93,510.27). Snapshot taken from Alpaca account state mid-session (~2 PM ET run) — MU post-earnings entry not executed/logged by any workflow today. Next action: Dec 21 open — reassess MU/other entries; weekly review due.
+
+
+---
+
+### Dec 21 — EOD Snapshot (Day 167, Monday)
+**Portfolio:** $93,510.27 | **Cash:** $93,510.27 (100%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** −$6,489.73 (−6.49%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day 167 (Monday). No open positions, no open orders; 100% cash. Zero trades today; weekly count 0/3 (new week). Equity unchanged vs Dec 18 ($93,510.27). No entries logged by any workflow. Next action: Dec 22 open — reassess entries per strategy.
