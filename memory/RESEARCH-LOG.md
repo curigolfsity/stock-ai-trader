@@ -13671,3 +13671,32 @@ _Sources: Alpaca API live 2026-12-17 (~10:07 AM UTC); WebSearch Dec 17 2026 (Ben
 - Default HOLD. Reassess MU at market-open after first 30–60 min if it stabilizes; otherwise pass. No entry in expiry-day chop without confirmation.
 
 _Sources: Alpaca API live 2026-12-18; WebSearch (Investing.com MU Q1 FY27 transcript; Grafa MU Q1; 24/7 Wall St; CNBC premarket; Tradingnews)_
+
+---
+
+### Pre-Market — 2026-12-21 (Day 167, Monday)
+
+**Account:** Equity $93,510.27 | Cash $93,510.27 (100%) | Buying Power $374,041.08 | Deployed $0 | Weekly trades: 1/3 (new week starts today → 0/3) | Daytrade count: not returned (assume 0) | No positions | No orders
+
+#### Market Context
+- **S&P 500:** Fri Dec 18 +1.5%; futures ~7,382 (+0.1%) Sun eve (Investing.com; premarket Mon not confirmed).
+- **VIX:** ~17.4 (down ~15% — possibly stale Dec 18 snapshot). Bear-regime read eases.
+- **WTI:** ~$81.1–81.3 (just under $82 energy gate). Brent not confirmed.
+- **10yr:** ~4.98% (>4.5% → growth gate active).
+- **Today:** No major releases. Tue: consumer confidence, 20yr auction. Wed Dec 23: PCE + Q3 GDP (3rd) + durable goods. Dec 24 early close, Dec 25 closed.
+- **Fed:** Jan 27 meeting; hike expectations the market focus. Not in FOMC window.
+
+#### Trade Ideas
+1. **MU** — post-earnings pullback from $859 close; enter only if stable ~$800 after open. ~23 sh; 10% trail; target ~$960. Chasing/falling-knife = pass.
+2. **XOM** — WTI ~$81 near $82 gate; needs 2-session confirm. BLOCKED today.
+3. **NVDA** — PASS (regulatory binary).
+
+#### Risk Factors
+- Thin holiday liquidity; PCE Wed could swing rate-hike odds
+- 10yr ~5%; hawkish Fed
+- Rally +1.5% Fri may be extended; 100% cash vs 75–85% target
+
+#### Decision: HOLD
+- No confirmed catalyst/entry today; reassess after first 30–60 min. Avoid pre-PCE entries absent clear setup.
+
+_Sources: Alpaca API live 2026-12-21; WebSearch (Investing.com futures Dec 20; CNBC premarket; tradingeconomics week ahead; heygotrade; roboforex; mlq.ai)_
