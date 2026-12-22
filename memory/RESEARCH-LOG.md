@@ -13700,3 +13700,30 @@ _Sources: Alpaca API live 2026-12-18; WebSearch (Investing.com MU Q1 FY27 transc
 - No confirmed catalyst/entry today; reassess after first 30–60 min. Avoid pre-PCE entries absent clear setup.
 
 _Sources: Alpaca API live 2026-12-21; WebSearch (Investing.com futures Dec 20; CNBC premarket; tradingeconomics week ahead; heygotrade; roboforex; mlq.ai)_
+
+---
+
+### Pre-Market — 2026-12-22 (Day 168, Tuesday)
+
+**Account:** Equity $93,510.27 | Cash $93,510.27 (100%) | Buying Power $374,041.08 | Deployed $0 | Weekly trades: 0/3 | Daytrade count: not returned (assume 0) | No positions | No orders
+
+#### Market Context
+- **S&P 500 futures / VIX / WTI / Brent:** Not confirmed — searches returned no Dec 22 data. Last known (Dec 21 log): SPX ~7,382 futures, VIX ~17.4 (maybe stale), WTI ~$81.2 (<$82 gate), 10yr ~4.98% (>4.5% growth gate active).
+- **MU:** No reliable current price (sources conflict). Last known ~$800–810 post-earnings pullback.
+- **Today:** Consumer confidence, 20yr auction. Wed Dec 23: PCE + Q3 GDP + durable goods. Dec 24 early close, Dec 25 closed.
+
+#### Trade Ideas
+1. **MU** — only if stable ~$800 after open; ~23 sh; 10% trail; target ~$960. No confirmation yet → pass pre-open.
+2. **XOM** — BLOCKED (WTI < $82 gate, needs 2-session confirm).
+3. **NVDA** — PASS (regulatory binary).
+
+#### Risk Factors
+- Pre-PCE positioning, thin holiday liquidity
+- 10yr ~5%, hawkish Fed (Jan hike odds)
+- Market data unverified today
+- 100% cash vs 75–85% target
+
+#### Decision: HOLD
+- No verified catalyst/data. Avoid entries pre-PCE absent clear setup.
+
+_Sources: Alpaca API live 2026-12-22; WebSearch (no Dec 22 data found)_
