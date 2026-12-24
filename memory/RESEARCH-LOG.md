@@ -13756,3 +13756,33 @@ _Sources: Alpaca API live 2026-12-22; WebSearch (no Dec 22 data found)_
 - No verified catalyst/data. Avoid entries pre-PCE absent clear setup.
 
 _Sources: Alpaca API live 2026-12-23; WebSearch (TheStreet futures Dec 21; 247wallst; oil data stale)_
+
+---
+
+### Pre-Market — 2026-12-24 (Day 170, Thursday)
+
+**Account:** Equity $93,510.27 | Cash $93,510.27 (100%) | Buying Power $374,041.08 | Deployed $0 | Weekly trades: 0/3 | Daytrade count: not returned (assume 0) | No positions | No orders
+
+#### Market Context
+- **S&P 500 futures:** conflicting (+0.1% to +0.9%); ~7,453 on one source. Provisional.
+- **VIX:** ~15.7 (down ~8–10%); Dec 22 close 17.35.
+- **WTI / Brent:** ~$81.1–81.9 / ~$88.7–90.4. WTI <$82 gate holds.
+- **10yr:** last known ~4.98% (>4.5% growth gate active).
+- **Today:** Early close 1:00pm ET; Dec 25 closed. Thin holiday liquidity.
+- **Held tickers:** none.
+
+#### Trade Ideas
+1. **MU** — only if stable ~$800; ~23 sh; 10% trail; target ~$960. Unconfirmed → pass.
+2. **XOM** — BLOCKED (WTI <$82 gate).
+3. **NVDA** — PASS (regulatory binary).
+
+#### Risk Factors
+- Half-day thin liquidity, holiday gap risk
+- 10yr ~5%, hawkish Fed
+- Market data conflicting across sources
+- 100% cash vs 75–85% target
+
+#### Decision: HOLD
+- No verified catalyst; no new entries into a half-day/holiday close.
+
+_Sources: Alpaca API live 2026-12-24; WebSearch (futures/VIX/oil snapshots, OilPriceAPI, worldoilmonitor)_
