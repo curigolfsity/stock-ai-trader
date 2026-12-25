@@ -1728,3 +1728,58 @@ _Note: no review entries exist for weeks ending Dec 4 / Dec 11 (missed). Stats b
 Rule adherence A− (buffer exit, ORCL skip, gates all correct; MU follow-through and two missed weekly reviews are process gaps), risk management B (exit preserved +$313; HON gains mostly surrendered), relative performance D (bot −1.16% vs S&P ~+2.5–3% = ~−4% gap; 100% cash into a sharp rebound). Phase P&L −$6,489.73 (−6.49%) after 30 weeks.
 
 ---
+
+## Week ending 2026-12-25
+
+_Holiday week: Dec 25 market closed, Dec 24 early close. 4 trading days (Dec 21–24)._
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $93,510.27 (Mon Dec 21 AM — 100% cash) |
+| Ending portfolio | $93,510.27 (Fri Dec 25 — 100% cash) |
+| Week return | $0.00 (0.00%) |
+| S&P 500 week | Unconfirmed (Dec 18 close 7,301.33; Dec 24 close not found; Dec 23 VIX 15.68, lowest since Oct 13 → market likely flat-to-up) |
+| Bot vs S&P | Unconfirmed; likely slightly negative |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | N/A |
+| Worst trade | N/A |
+| Profit factor | N/A |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No trades |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | None. 100% cash, no open orders |
+
+### What Worked
+- No stop, order, or API errors; account clean
+- Capital preserved; no forced entries into thin holiday liquidity
+- Gate checks (WTI <$82 blocks Energy, NVDA regulatory binary, 10yr ~5%) applied consistently
+
+### What Didn't Work
+- 0 trades, 0% deployed vs 75–85% target — 2nd straight week in cash
+- MU plan (enter if stable ~$800) never executed; no workflow owned the trigger
+- Daily workflows defaulted to HOLD with "reassess next open" every day — no re-entry trigger defined
+- Phase P&L stuck at −6.49% while VIX fell to 15.68 (risk-on backdrop)
+
+### Key Lessons
+- "Reassess" is not a decision. Without a numeric trigger, the bot sits in cash indefinitely
+- Gates (yield ~5%, oil <$82) are blocking almost all candidates; cash drag now costs more than the risk they avoid
+- Holiday weeks need entries placed before Dec 23 or deferred explicitly to the new year
+
+### Adjustments for Next Week
+- **Mon Dec 28:** Make an explicit MU yes/no at market-open with numeric entry (e.g. ≥$800 and SPY green at 10:00 ET); ~23 sh ≤20%, 10% trail GTC
+- Find at least one more gate-clear candidate; target ≥50% deployed by Dec 30
+- Max 3 new trades/week; Dec 31 half-day risk — no entries after Dec 30 unless setup is clean
+- Jan 1 closed; year-end rebalancing flows may add volatility
+
+### Overall Grade: D
+Rule adherence A (nothing violated), risk management A (no exposure), activity/relative performance F (0 trades, 100% cash, no trigger for re-entry). Phase P&L −$6,489.73 (−6.49%) after 30 weeks.
+
+---
