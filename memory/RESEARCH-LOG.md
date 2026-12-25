@@ -13786,3 +13786,30 @@ _Sources: Alpaca API live 2026-12-23; WebSearch (TheStreet futures Dec 21; 247wa
 - No verified catalyst; no new entries into a half-day/holiday close.
 
 _Sources: Alpaca API live 2026-12-24; WebSearch (futures/VIX/oil snapshots, OilPriceAPI, worldoilmonitor)_
+
+---
+
+### Pre-Market — 2026-12-25 (Day 171, Friday) — MARKET CLOSED (Christmas)
+
+**Account:** Equity $93,510.27 | Cash $93,510.27 (100%) | Buying Power $374,041.08 | Deployed $0 | Weekly trades: 0/3 | Daytrade count: not returned (assume 0) | No positions | No orders
+
+#### Market Context
+- US equities closed; futures/oil/FX closed. No releases.
+- **VIX:** last known 15.68 (Dec 23 close, lowest since Oct 13).
+- **WTI/Brent:** no fresh print; last known ~$81–82 / ~$89–90 (stale).
+- **Held tickers:** none.
+
+#### Trade Ideas (for Dec 28 reassessment)
+1. **MU** — only if stable ~$800; ~23 sh; 10% trail; target ~$960. Unconfirmed.
+2. **XOM** — BLOCKED unless WTI >$82 gate cleared.
+3. **NVDA** — PASS (regulatory binary).
+
+#### Risk Factors
+- Closed market; no execution possible
+- 10yr ~5% growth gate; thin year-end liquidity
+- 100% cash vs 75–85% target
+
+#### Decision: HOLD
+- Market closed. Reassess Dec 28 with fresh data.
+
+_Sources: Alpaca API live 2026-12-25; WebSearch (holiday closure, Dec 23 VIX)_
