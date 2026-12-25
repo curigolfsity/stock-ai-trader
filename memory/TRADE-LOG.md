@@ -8232,3 +8232,15 @@ _Midday Dec 17: 100% cash. No positions, no orders. No -7% cuts, no stop tighten
 | — | — | — | — | — | — | — |
 
 **Notes:** Day 170 (Thursday, Christmas Eve, early close). No open positions, no open orders; 100% cash. Zero trades today; weekly count 0/3. Equity unchanged vs Dec 23 ($93,510.27). No entries logged by any workflow. Next action: Dec 28 open — reassess entries per strategy.
+
+
+---
+
+### Dec 25 — EOD Snapshot (Day 171, Friday)
+**Portfolio:** $93,510.27 | **Cash:** $93,510.27 (100%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** −$6,489.73 (−6.49%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day 171 (Friday, Christmas — US markets closed). No open positions, no open orders; 100% cash. Zero trades today; weekly count 0/3. Equity unchanged vs Dec 24 ($93,510.27). Next action: Dec 28 open — reassess entries per strategy.
