@@ -13842,3 +13842,32 @@ _Sources: Alpaca API live 2026-12-25; WebSearch (holiday closure, Dec 23 VIX)_
 - No verified catalyst or fresh data. Patience > activity.
 
 _Sources: Alpaca API live 2026-12-28; WebSearch (thin/stale; TradingEconomics week-ahead)_
+
+---
+
+### Pre-Market — 2026-12-29 (Day 173, Tuesday)
+
+**Account:** Equity $93,510.27 | Cash $93,510.27 (100%) | Buying Power $374,041.08 | Deployed $0 | Weekly trades: 0/3 | Daytrade count: not returned (assume 0) | No positions | No orders
+
+#### Market Context
+- **S&P 500:** last verified close 7,430.93 (Dec 24). No verified Dec 28 close or Dec 29 futures print (search stale).
+- **VIX:** last known ~15.7–17.2 (Dec 23). No fresh print.
+- **WTI/Brent:** last known ~$81.5 / ~$89–90 (stale).
+- **10yr:** last known ~4.98% (>4.5% growth gate active).
+- **Today:** Light calendar; thin year-end liquidity. No confirmed major earnings/releases.
+- **Held tickers:** none.
+
+#### Trade Ideas
+1. **MU** — unverified price; pass unless confirmed. 10% trail; target +20%.
+2. **XOM** — BLOCKED unless WTI >$82 verified.
+3. **NVDA** — PASS (regulatory binary).
+
+#### Risk Factors
+- Unverified data; thin liquidity
+- 10yr ~5% growth gate; hawkish Fed
+- 100% cash vs 75–85% target (drag)
+
+#### Decision: HOLD
+- No verified catalyst or fresh data. Patience > activity.
+
+_Sources: Alpaca API live 2026-12-29; WebSearch (stale)_
