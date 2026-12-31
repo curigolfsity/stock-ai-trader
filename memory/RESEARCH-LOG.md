@@ -13901,3 +13901,33 @@ _Sources: Alpaca API live 2026-12-29; WebSearch (stale)_
 - No verified catalyst; growth gate active. Patience > activity.
 
 _Sources: Alpaca API live 2026-12-30; WebSearch (SquawkNews, IC Markets, CBOE, commodity-board)_
+
+
+---
+
+### Pre-Market — 2026-12-31 (Day 175, Thursday)
+
+**Account:** Equity $93,510.27 | Cash $93,510.27 (100%) | Buying Power $374,041.08 | Deployed $0 | Weekly trades: 0/3 | Daytrade count: not returned (assume 0) | No positions | No orders
+
+#### Market Context
+- **S&P 500 futures:** no verified Dec 31 print (search stale). Last known ~7,393–7,431.
+- **VIX:** no fresh print; last known ~15.6–17.2.
+- **WTI/Brent:** unverified; sources conflict ($79–87 WTI). XOM gate stays blocked unless >$82 verified.
+- **10yr:** ~4.98% last known (>4.5% growth gate active).
+- **Today:** Jobless claims 8:30 ET (prior 181K); Dec FOMC minutes (hawkish: hiked, more possible); EIA 10:30. Last session of 2026, thin liquidity, holiday Jan 1.
+- **Held tickers:** none.
+
+#### Trade Ideas
+1. **MU** — unverified price; pass unless confirmed. 10% trail; target +20%.
+2. **XOM** — BLOCKED (WTI not verified >$82).
+3. **NVDA** — PASS (regulatory binary).
+
+#### Risk Factors
+- Hawkish minutes; year-end thin liquidity/rebalancing
+- 10yr ~5% growth gate
+- 100% cash vs 75–85% target (drag)
+
+#### Decision: HOLD
+- No verified catalyst; growth gate active. Patience > activity.
+
+_Sources: Alpaca API live 2026-12-31; WebSearch (stale/thin)_
