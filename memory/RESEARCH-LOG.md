@@ -13931,3 +13931,29 @@ _Sources: Alpaca API live 2026-12-30; WebSearch (SquawkNews, IC Markets, CBOE, c
 - No verified catalyst; growth gate active. Patience > activity.
 
 _Sources: Alpaca API live 2026-12-31; WebSearch (stale/thin)_
+
+
+---
+
+### Pre-Market — 2027-01-01 (Day 176, Friday) — MARKET HOLIDAY
+
+**Account:** Equity $93,510.27 | Cash $93,510.27 (100%) | Buying Power $374,041.08 | Deployed $0 | Weekly trades: 0/3 | Daytrade count: not returned (assume 0) | No positions | No orders
+
+#### Market Context
+- **US markets closed** (New Year's Day). NYSE/Nasdaq/CME/bond market shut. Reopen Mon Jan 4, 9:30 ET.
+- **S&P futures / VIX / WTI:** no prints (closed). Last known: VIX ~15.6–15.9, WTI ~$79.
+- **10yr:** ~4.98% last known (>4.5% growth gate active).
+- **Held tickers:** none.
+
+#### Trade Ideas
+1. **MU** — unverified; pass unless confirmed Jan 4. 10% trail; target +20%.
+2. **XOM** — BLOCKED (WTI <$82).
+3. **NVDA** — PASS (regulatory binary).
+
+#### Risk Factors
+- Holiday gap risk into Jan 4; 10yr ~5% growth gate; 100% cash drag
+
+#### Decision: HOLD
+- Market closed. Reassess Jan 4.
+
+_Sources: Alpaca API live 2027-01-01; WebSearch_
