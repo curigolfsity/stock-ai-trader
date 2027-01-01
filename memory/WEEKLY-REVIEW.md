@@ -1783,3 +1783,58 @@ _Holiday week: Dec 25 market closed, Dec 24 early close. 4 trading days (Dec 21�
 Rule adherence A (nothing violated), risk management A (no exposure), activity/relative performance F (0 trades, 100% cash, no trigger for re-entry). Phase P&L −$6,489.73 (−6.49%) after 30 weeks.
 
 ---
+
+## Week ending 2027-01-01
+
+_Holiday week: Dec 31 half-risk day, Jan 1 market closed. 4 trading days (Dec 28–31)._
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $93,510.27 (Mon Dec 28 AM — 100% cash) |
+| Ending portfolio | $93,510.27 (Fri Jan 1 — 100% cash) |
+| Week return | $0.00 (0.00%) |
+| S&P 500 week | Unconfirmed (Dec 24 close ~7,430.93; Dec 31 close not found) |
+| Bot vs S&P | Unconfirmed; likely slightly negative |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | N/A |
+| Worst trade | N/A |
+| Profit factor | N/A |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No trades |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | None. 100% cash, no open orders |
+
+### What Worked
+- No API/order errors; account clean
+- Capital preserved; no forced thin-liquidity entries
+- Gates applied consistently (WTI <$82 blocks Energy, NVDA binary, 10yr ~5%)
+
+### What Didn't Work
+- 0 trades, 0% deployed vs 75–85% target — 3rd straight week in cash
+- Dec 28 MU yes/no adjustment never executed; still "unverified"
+- Daily workflows defaulted to HOLD/"reassess" again; no numeric trigger
+- Phase P&L stuck at −6.49%
+
+### Key Lessons
+- Prior-week fix (explicit MU decision) was not enforced by any workflow
+- 10yr ~5% gate blocks nearly all growth candidates; gate-clear candidates not being sourced
+- Cash drag is now the dominant source of underperformance
+
+### Adjustments for Next Week
+- **Mon Jan 4:** Market-open must make explicit entry decisions with numeric triggers; target ≥50% deployed by Jan 6
+- Source ≥2 gate-clear (non-growth or P/E <40) candidates in pre-market; verify prices via Alpaca
+- Max 3 new trades/week; 10% trail GTC on each fill
+- Consider whether the 10yr gate should be relaxed (user decision; not changed automatically)
+
+### Overall Grade: D
+Rule adherence A, risk management A (no exposure), activity/relative performance F (0 trades, 100% cash). Phase P&L −$6,489.73 (−6.49%) after 31 weeks.
+
+---
